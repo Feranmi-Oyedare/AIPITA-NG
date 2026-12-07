@@ -1,0 +1,14 @@
+# Raw downloads are not committed (size and licensing); see data/README.md
+data/**
+!data/README.md
+output/_wb_roads/
+
+# Python / Jupyter / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+__MACOSX/
+~$*

@@ -1,0 +1,10 @@
+# Shared safety net — each sector also has its own .gitignore
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+~$*

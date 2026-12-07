@@ -1,0 +1,18 @@
+# Raw source files are not committed (size and licensing); see data/raw/README.md
+data/raw/**
+!data/raw/README.md
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+__MACOSX/
+~$*
+.ipynb_checkpoints/

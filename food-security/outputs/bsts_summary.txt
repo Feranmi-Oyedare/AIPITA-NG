@@ -1,0 +1,18 @@
+SINGLE SPLIT:
+                      label    n     cov80   width80     cov95    width95       auc pr_auc     brier  spike_rate
+0    single_split_unclipped  814  0.794840  8.444953  0.933661  12.888190  0.643166   None  0.220337    0.312039
+1  single_split_clipped_5sd  814  0.797297  5.719608  0.932432   8.738577  0.642137   None  0.222866    0.312039
+
+WALK-FORWARD PER FOLD:
+   label    n     cov80   width80     cov95   width95       auc pr_auc     brier  spike_rate  bad_rhat
+0  fold1  111  0.819820  2.366466  0.963964  3.621419  0.638372   None  0.175767    0.225225         0
+1  fold2  111  0.846847  5.084676  0.963964  7.755571  0.451316   None  0.243824    0.315315         0
+2  fold3  111  0.333333  2.501362  0.558559  3.826863  0.634146   None  0.536972    0.630631         0
+3  fold4  111  0.684685  2.531757  0.873874  3.879644  0.635375   None  0.181475    0.207207         0
+4  fold5  111  0.189189  2.565490  0.468468  3.918672  0.629464   None  0.504699    0.567568         0
+5  fold6  111  0.684685  2.748974  0.873874  4.204761  0.710754   None  0.106981    0.117117         0
+6  fold7  148  0.709459  2.778410  0.851351  4.243076  0.725854   None  0.153386    0.168919         0
+
+WALK-FORWARD POOLED:
+              label    n     cov80   width80     cov95   width95       auc pr_auc     brier  spike_rate
+0  pooled_all_folds  814  0.614251  2.932264  0.796069  4.481504  0.593676   None  0.266486    0.312039

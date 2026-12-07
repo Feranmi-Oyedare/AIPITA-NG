@@ -1,0 +1,38 @@
+period,crash,causes,killed,note
+2017Q1,False,False,,
+2017Q2,False,False,,
+2017Q3,True,True,1070.0,causes use the older 22-code FRSC list
+2017Q4,True,False,1306.0,crashes: from PDF appendix; causes: cause table not readable in PDF (scanned image / unknown code order) - skipped
+2018Q1,True,True,1292.0,crashes: NBS TOTAL row does not match its own state rows; state rows kept
+2018Q2,True,True,1331.0,crashes: from PDF appendix; causes: from PDF appendix (standard 18-code order)
+2018Q3,False,False,,
+2018Q4,True,True,1538.0,
+2019Q1,False,False,,no quarterly state data: 2019 published as full-year only
+2019Q2,False,False,,no quarterly state data: 2019 published as full-year only
+2019Q3,False,False,,no quarterly state data: 2019 published as full-year only
+2019Q4,False,False,,no quarterly state data: 2019 published as full-year only
+2020Q1,False,False,,
+2020Q2,True,True,855.0,
+2020Q3,True,True,1236.0,
+2020Q4,True,True,1818.0,
+2021Q1,True,True,1668.0,
+2021Q2,True,True,1453.0,
+2021Q3,True,True,1432.0,
+2021Q4,True,True,1652.0,
+2022Q1,True,True,1834.0,
+2022Q2,True,True,1538.0,
+2022Q3,True,True,1476.0,
+2022Q4,True,True,1608.0,
+2023Q1,True,True,1441.0,
+2023Q2,True,True,1409.0,
+2023Q3,True,True,908.0,
+2023Q4,True,True,1323.0,
+2024Q1,True,True,1471.0,
+2024Q2,True,True,1305.0,
+2024Q3,True,True,1035.0,causes use the older 22-code FRSC list
+2024Q4,True,True,1610.0,
+2025Q1,True,True,1593.0,
+2025Q2,True,True,1245.0,
+2025Q3,True,True,1077.0,
+2025Q4,True,True,1374.0,
+2026Q1,True,True,1347.0,

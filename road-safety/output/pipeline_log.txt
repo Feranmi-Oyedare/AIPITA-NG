@@ -1,0 +1,85 @@
+
+[1/8] Finding files
+Scanning road_safety_data
+  unzipped Road_Transport _Q3_2025.zip
+  unzipped Road_Transport _Q42024,Q1Q2_2025.zip
+  unzipped Road_Transport_Q1_2026.zip
+  unzipped Road_Transport_Q4_2025.zip
+  unzipped PMS_Report_MAY_2026.zip
+  unzipped PMS_REPORT_NOV_2025.zip
+  unzipped PMS_Report_AUG_SEPT_2025.zip
+  unzipped PMS_Report_FEBRUARY_2026.zip
+Files found (duplicates ignored):
+  acled                1
+  fuel_pms            20
+  gee_chirps           1
+  gee_era5             1
+  gee_viirs            1
+  gee_worldpop         1
+  gee_worldpop_gp      1
+  population_pdf       1
+  population_xlsx      1
+  road_transport      21
+
+[2/8] Calendar features
+  calendar: 48 quarters 2016Q1-2027Q4
+
+[3/8] Earth Engine satellite data
+  satellite covariates: 1554 rows, 37 states, 2016Q1-2026Q2
+  WorldPop: 777 rows
+
+[4/8] NBS road transport (crashes & causes)
+  Road Transport Data Q3 2024.xlsx: cumulative file, 16 quarters (to 2024Q3)
+  Road Transport Data Q3_2025.xlsx: cumulative file, 20 quarters (to 2025Q3)
+  Road Transport Data Q1_2025.xlsx: cumulative file, 18 quarters (to 2025Q1)
+  Road Transport Data Q2_2025.xlsx: cumulative file, 19 quarters (to 2025Q2)
+  Road Transport Data Q4_2024.xlsx: cumulative file, 17 quarters (to 2024Q4)
+  Road Transport Data Q1_2026.xlsx: cumulative file, 22 quarters (to 2026Q1)
+  Road Transport Data Q4_2025 rev.xlsx: cumulative file, 21 quarters (to 2025Q4)
+  Road Transport 2019.xlsx: full-year 2019 (state ANNUAL totals, kept separately)
+  Road transport Q2 2020.xlsx: 2020Q2
+  road transport Data q4 2018.xlsx: 2018Q4
+  road transport Q3 2017.xlsx: 2017Q3
+  road transport Q3 2020.xlsx: 2020Q3
+  road transport q1 2018.xlsx: 2018Q1
+  Road_Transport_Data_-_Q2_2018.pdf: 2018Q2 (from PDF)
+  Road_Transport_Data_-_Q4_2017_.pdf: 2017Q4 (from PDF)
+  state-quarters in more than one release: 777, revised between releases: 0
+  note: Road Transport Data Q3_2025.xlsx causes 2023Q1: incomplete (13 codes, no TOTAL); block runs into ['2023Q2']
+  note: Road Transport Data Q1_2026.xlsx causes 2023Q1: incomplete (13 codes, no TOTAL); block runs into ['2023Q2']
+  note: Road Transport Data Q4_2025 rev.xlsx causes 2023Q1: incomplete (13 codes, no TOTAL); block runs into ['2023Q2']
+  note: road transport q1 2018.xlsx crashes 2018Q1: NBS TOTAL row does not match its own state rows; state rows kept
+  note: Road_Transport_Data_-_Q4_2017_.pdf causes 2017Q4: cause table not readable in PDF (scanned image / unknown code order) - skipped
+  crash data: 29 quarters (2017Q3-2026Q1); cause data: 28 quarters
+
+[5/8] Population
+  population: 37 states, 2016-2027; 2023 sum of states 221,250,127 vs NBS national 221,250,127
+
+[6/8] ACLED conflict data
+  ACLED: 1591 rows, 37 states, 2015Q4-2026Q2 (data to 2026-09-25)
+
+[7/8] Petrol prices
+  PMS_June_2024.xlsx: 111 values, 2023-06 to 2024-06
+  Fuel_MAY_2026.xlsx: 111 values, 2025-05 to 2026-05
+  FEBRUARY 2022 REPORT FUEL.xlsx: 111 values, 2021-02 to 2022-02
+  PMS NOV 2024 REPORT.xlsx: 111 values, 2023-11 to 2024-11
+  PMS_AUG_2024.xlsx: 111 values, 2023-08 to 2024-08
+  PMS_FEB_2024.xlsx: 111 values, 2023-02 to 2024-02
+  PMS_Fuel AUGUST 2022.xlsx: 111 values, 2021-08 to 2022-08
+  PMS_Fuel NOV 2022.xlsx: 111 values, 2021-11 to 2022-11
+  PMS_Fuel Report May 2022.xlsx: 1628 values, 2019-01 to 2022-05
+  PMS_Report_May_2024.pdf: 111 values, 2023-05 to 2024-05
+  Fuel_NOV_2025.xlsx: 111 values, 2024-11 to 2025-11
+  PMS AUGUST 2025.xlsx: 111 values, 2024-08 to 2025-08
+  PMS_SEPTEMBER_2025.xlsx: 111 values, 2024-09 to 2025-09
+  PMS_FEBRUARY_ 2026.xlsx: 111 values, 2025-02 to 2026-02
+  pms dec 2020.xlsx: 1739 values, 2016-01 to 2020-12
+  petrol: state-months in >1 file: 1221, disagreeing by >1%: 0
+  petrol quarterly: 1443 rows, 2016Q1-2026Q2
+
+[8/8] Master panel
+  master panel: 1628 rows x 81 columns; crash data in 29 of 37 quarters (2017Q1-2026Q1)
+  quarters with no crash data: 2017Q1, 2017Q2, 2018Q3, 2019Q1, 2019Q2, 2019Q3, 2019Q4, 2020Q1
+
+Done in 17s. Results in: output
+Open master_panel.xlsx (start with the Coverage tab). Full log: pipeline_log.txt

@@ -1,0 +1,42 @@
+{
+  "main_model_37state_no_rtfp": {
+    "roc_auc": 0.550117019402572,
+    "pr_auc": 0.3619298853207828
+  },
+  "naive_persistence_baseline": {
+    "roc_auc": 0.4279386969323301
+  },
+  "logistic_regression_baseline": {
+    "roc_auc": 0.5754502520740536,
+    "pr_auc": 0.3547216305439464
+  },
+  "enhanced_model_14state_with_rtfp": {
+    "roc_auc": 0.42021129487250397,
+    "pr_auc": 0.3183600110601795
+  },
+  "main_model_on_14state_subset_no_rtfp": {
+    "roc_auc": 0.5081033242989104
+  },
+  "fixed_threshold_sensitivity": {
+    "roc_auc": 0.491445285010556,
+    "pr_auc": 0.5246133885702935,
+    "fixed_threshold_pp_mom": 2.5649822220464324
+  },
+  "hhi_source_year": 2009,
+  "rtfp_covered_states": [
+    "Abia",
+    "Adamawa",
+    "Borno",
+    "Gombe",
+    "Jigawa",
+    "Kaduna",
+    "Kano",
+    "Katsina",
+    "Kebbi",
+    "Lagos",
+    "Oyo",
+    "Sokoto",
+    "Yobe",
+    "Zamfara"
+  ]
+}

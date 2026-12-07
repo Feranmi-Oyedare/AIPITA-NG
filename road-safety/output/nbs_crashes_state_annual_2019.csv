@@ -1,0 +1,38 @@
+state,period,source,crashes_fatal,crashes_serious,crashes_minor,crashes_total,injured,killed,casualties_total,people_involved
+Abia,2019FY,Road Transport 2019.xlsx,35.0,64.0,7.0,106.0,428.0,50.0,478.0,891.0
+Adamawa,2019FY,Road Transport 2019.xlsx,33.0,131.0,6.0,170.0,554.0,81.0,635.0,1044.0
+Akwa Ibom,2019FY,Road Transport 2019.xlsx,24.0,50.0,17.0,91.0,232.0,36.0,268.0,581.0
+Anambra,2019FY,Road Transport 2019.xlsx,55.0,109.0,28.0,192.0,461.0,98.0,559.0,1398.0
+Bauchi,2019FY,Road Transport 2019.xlsx,149.0,212.0,3.0,364.0,1765.0,349.0,2114.0,2944.0
+Bayelsa,2019FY,Road Transport 2019.xlsx,5.0,13.0,2.0,20.0,53.0,6.0,59.0,141.0
+Benue,2019FY,Road Transport 2019.xlsx,62.0,139.0,72.0,273.0,851.0,161.0,1012.0,1660.0
+Borno,2019FY,Road Transport 2019.xlsx,12.0,57.0,2.0,71.0,258.0,31.0,289.0,429.0
+Cross River,2019FY,Road Transport 2019.xlsx,33.0,55.0,15.0,103.0,233.0,64.0,297.0,528.0
+Delta,2019FY,Road Transport 2019.xlsx,63.0,108.0,31.0,202.0,541.0,94.0,635.0,1488.0
+Ebonyi,2019FY,Road Transport 2019.xlsx,46.0,61.0,10.0,117.0,361.0,71.0,432.0,1037.0
+Edo,2019FY,Road Transport 2019.xlsx,84.0,128.0,30.0,242.0,801.0,171.0,972.0,2148.0
+Ekiti,2019FY,Road Transport 2019.xlsx,14.0,63.0,12.0,89.0,264.0,32.0,296.0,625.0
+Enugu,2019FY,Road Transport 2019.xlsx,56.0,101.0,15.0,172.0,632.0,83.0,715.0,1553.0
+FCT,2019FY,Road Transport 2019.xlsx,178.0,767.0,236.0,1181.0,2513.0,262.0,2775.0,6679.0
+Gombe,2019FY,Road Transport 2019.xlsx,66.0,269.0,14.0,349.0,1113.0,159.0,1272.0,2092.0
+Imo,2019FY,Road Transport 2019.xlsx,47.0,80.0,11.0,138.0,438.0,67.0,505.0,1034.0
+Jigawa,2019FY,Road Transport 2019.xlsx,131.0,144.0,5.0,280.0,902.0,200.0,1102.0,1545.0
+Kaduna,2019FY,Road Transport 2019.xlsx,276.0,624.0,36.0,936.0,3743.0,484.0,4227.0,7669.0
+Kano,2019FY,Road Transport 2019.xlsx,100.0,258.0,12.0,370.0,1402.0,255.0,1657.0,2615.0
+Katsina,2019FY,Road Transport 2019.xlsx,83.0,263.0,5.0,351.0,1403.0,183.0,1586.0,2206.0
+Kebbi,2019FY,Road Transport 2019.xlsx,35.0,177.0,8.0,220.0,657.0,48.0,705.0,1034.0
+Kogi,2019FY,Road Transport 2019.xlsx,94.0,221.0,42.0,357.0,1235.0,193.0,1428.0,3519.0
+Kwara,2019FY,Road Transport 2019.xlsx,91.0,183.0,20.0,294.0,1150.0,197.0,1347.0,2323.0
+Lagos,2019FY,Road Transport 2019.xlsx,90.0,282.0,170.0,542.0,914.0,117.0,1031.0,3895.0
+Nasarawa,2019FY,Road Transport 2019.xlsx,106.0,265.0,134.0,505.0,1563.0,208.0,1771.0,2854.0
+Niger,2019FY,Road Transport 2019.xlsx,129.0,348.0,11.0,488.0,1768.0,303.0,2071.0,3325.0
+Ogun,2019FY,Road Transport 2019.xlsx,202.0,410.0,124.0,736.0,2205.0,364.0,2569.0,6041.0
+Ondo,2019FY,Road Transport 2019.xlsx,107.0,240.0,26.0,373.0,1135.0,177.0,1312.0,2906.0
+Osun,2019FY,Road Transport 2019.xlsx,82.0,143.0,2.0,227.0,1004.0,153.0,1157.0,2265.0
+Oyo,2019FY,Road Transport 2019.xlsx,148.0,292.0,27.0,467.0,1443.0,276.0,1719.0,3511.0
+Plateau,2019FY,Road Transport 2019.xlsx,36.0,99.0,77.0,212.0,678.0,68.0,746.0,1388.0
+Rivers,2019FY,Road Transport 2019.xlsx,21.0,72.0,45.0,138.0,288.0,26.0,314.0,918.0
+Sokoto,2019FY,Road Transport 2019.xlsx,38.0,124.0,3.0,165.0,582.0,80.0,662.0,1000.0
+Taraba,2019FY,Road Transport 2019.xlsx,33.0,156.0,1.0,190.0,535.0,55.0,590.0,964.0
+Yobe,2019FY,Road Transport 2019.xlsx,74.0,95.0,4.0,173.0,1027.0,132.0,1159.0,1645.0
+Zamfara,2019FY,Road Transport 2019.xlsx,58.0,108.0,2.0,168.0,849.0,149.0,998.0,1406.0

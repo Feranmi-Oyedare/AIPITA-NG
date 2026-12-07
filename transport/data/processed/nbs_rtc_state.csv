@@ -1,0 +1,1148 @@
+period,source_file,state,fatal,serious,minor,total_cases,number_injured,number_killed,total_casualty,people_involved
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Abia,5,14,0,19,88,9,97,222
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Adamawa,6,33,1,40,91,12,103,264
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Akwa Ibom,8,13,6,27,55,14,69,162
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Anambra,8,38,25,71,119,16,135,481
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Bauchi,30,55,0,85,359,61,420,633
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Bayelsa,2,4,1,7,23,9,32,103
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Benue,21,19,43,83,308,47,355,515
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Borno,2,4,2,8,28,2,30,52
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Cross River,7,11,0,18,50,12,62,81
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Delta,18,20,4,42,111,24,135,254
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Ebonyi,32,29,11,72,110,41,151,421
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Edo,18,37,8,63,200,26,226,491
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Ekiti,3,9,0,12,45,5,50,111
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Enugu,12,23,12,47,188,19,207,401
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,FCT,58,239,49,346,752,111,863,1844
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Gombe,8,26,0,34,134,16,150,198
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Imo,14,31,2,47,159,22,181,402
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Jigawa,11,41,0,52,178,16,194,310
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Kaduna,72,120,8,200,810,140,950,1604
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Kano,20,58,3,81,337,38,375,603
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Katsina,15,55,1,71,291,32,323,520
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Kebbi,8,33,1,42,195,91,286,328
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Kogi,29,55,5,89,403,54,457,862
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Kwara,18,23,3,44,255,34,289,508
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Lagos,23,75,29,127,292,34,326,958
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Nasarawa,24,44,51,119,333,42,375,586
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Niger,31,102,6,139,444,51,495,934
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Ogun,24,46,11,81,238,35,273,591
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Ondo,30,52,5,87,285,57,342,629
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Osun,19,36,1,56,238,65,303,579
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Oyo,28,56,4,88,318,38,356,671
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Plateau,10,18,39,67,241,22,263,414
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Rivers,5,21,10,36,85,8,93,188
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Sokoto,7,21,0,28,91,20,111,145
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Taraba,1,20,0,21,71,1,72,94
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Yobe,11,4,1,16,95,15,110,146
+Q2 2017,Road_Transport_Data_–_Q2_2017.xlsx,Zamfara,21,17,0,38,250,40,290,364
+Q3 2017,road transport Q3 2017.xlsx,Abia,1,18,0,19,70,2,72,242
+Q3 2017,road transport Q3 2017.xlsx,Adamawa,3,22,1,26,49,5,54,137
+Q3 2017,road transport Q3 2017.xlsx,Akwa Ibom,6,9,4,19,32,8,40,95
+Q3 2017,road transport Q3 2017.xlsx,Anambra,13,34,20,67,104,16,120,406
+Q3 2017,road transport Q3 2017.xlsx,Bauchi,27,44,2,73,354,48,402,638
+Q3 2017,road transport Q3 2017.xlsx,Bayelsa,3,8,2,13,28,4,32,77
+Q3 2017,road transport Q3 2017.xlsx,Benue,10,17,44,71,157,16,173,327
+Q3 2017,road transport Q3 2017.xlsx,Borno,3,4,0,7,40,4,44,60
+Q3 2017,road transport Q3 2017.xlsx,Cross River,6,7,1,14,43,19,62,90
+Q3 2017,road transport Q3 2017.xlsx,Delta,14,8,9,31,113,30,143,236
+Q3 2017,road transport Q3 2017.xlsx,Ebonyi,22,30,16,68,126,30,156,435
+Q3 2017,road transport Q3 2017.xlsx,Edo,12,21,4,37,149,46,195,541
+Q3 2017,road transport Q3 2017.xlsx,Ekiti,4,10,0,14,39,6,45,78
+Q3 2017,road transport Q3 2017.xlsx,Enugu,18,21,4,43,139,32,171,365
+Q3 2017,road transport Q3 2017.xlsx,FCT,38,173,37,248,597,56,653,1357
+Q3 2017,road transport Q3 2017.xlsx,Gombe,2,26,1,29,75,5,80,148
+Q3 2017,road transport Q3 2017.xlsx,Imo,10,22,4,36,138,14,152,285
+Q3 2017,road transport Q3 2017.xlsx,Jigawa,10,31,0,41,138,28,166,255
+Q3 2017,road transport Q3 2017.xlsx,Kaduna,58,99,9,166,661,108,769,1336
+Q3 2017,road transport Q3 2017.xlsx,Kano,18,30,0,48,193,56,249,368
+Q3 2017,road transport Q3 2017.xlsx,Katsina,10,44,0,54,236,17,253,380
+Q3 2017,road transport Q3 2017.xlsx,Kebbi,7,23,4,34,73,10,83,128
+Q3 2017,road transport Q3 2017.xlsx,Kogi,23,62,13,98,381,53,434,1150
+Q3 2017,road transport Q3 2017.xlsx,Kwara,15,32,3,50,167,35,202,380
+Q3 2017,road transport Q3 2017.xlsx,Lagos,12,50,30,92,151,18,169,642
+Q3 2017,road transport Q3 2017.xlsx,Nasarawa,16,30,65,111,291,30,321,532
+Q3 2017,road transport Q3 2017.xlsx,Niger,23,92,6,121,338,43,381,709
+Q3 2017,road transport Q3 2017.xlsx,Ogun,34,56,12,102,375,62,437,881
+Q3 2017,road transport Q3 2017.xlsx,Ondo,19,47,7,73,181,29,210,495
+Q3 2017,road transport Q3 2017.xlsx,Osun,26,29,2,57,333,56,389,614
+Q3 2017,road transport Q3 2017.xlsx,Oyo,27,45,5,77,264,68,332,681
+Q3 2017,road transport Q3 2017.xlsx,Plateau,11,19,40,70,201,22,223,468
+Q3 2017,road transport Q3 2017.xlsx,Rivers,6,14,5,25,83,16,99,163
+Q3 2017,road transport Q3 2017.xlsx,Sokoto,4,11,1,16,95,9,104,120
+Q3 2017,road transport Q3 2017.xlsx,Taraba,10,24,0,34,110,16,126,199
+Q3 2017,road transport Q3 2017.xlsx,Yobe,8,10,0,18,126,17,143,158
+Q3 2017,road transport Q3 2017.xlsx,Zamfara,11,13,0,24,153,36,189,227
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Abia,3,6,2,11,36,4,40,74
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Adamawa,2,24,1,27,88,5,93,161
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Akwa Ibom,6,15,2,23,58,11,69,138
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Anambra,14,30,8,52,129,27,156,311
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Bauchi,26,71,0,97,443,38,481,754
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Bayelsa,5,11,0,16,31,7,38,74
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Benue,28,20,39,87,262,48,310,461
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Borno,3,1,1,5,30,5,35,44
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Cross River,2,4,1,7,10,3,13,17
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Delta,8,6,0,14,78,11,89,123
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Ebonyi,22,36,17,75,171,31,202,518
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Edo,26,30,4,60,286,39,325,697
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Ekiti,4,8,1,13,47,5,52,125
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Enugu,14,18,6,38,95,27,122,334
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,FCT,35,141,29,205,449,54,503,1253
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Gombe,16,45,0,61,210,30,240,364
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Imo,9,14,3,26,84,30,114,223
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Jigawa,54,30,0,84,246,103,349,458
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Kaduna,48,101,4,153,558,94,652,1116
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Kano,35,46,0,81,440,67,507,699
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Katsina,13,46,0,59,241,28,269,375
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Kebbi,7,32,0,39,99,17,116,168
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Kogi,33,60,9,102,438,89,527,1013
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Kwara,21,24,4,49,172,38,210,325
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Lagos,15,45,18,78,162,27,189,531
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Nasarawa,33,30,74,137,472,65,537,838
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Niger,28,75,3,106,325,52,377,725
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Ogun,40,46,11,97,291,71,362,822
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Ondo,25,65,13,103,220,38,258,611
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Osun,18,25,1,44,206,23,229,367
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Oyo,27,51,6,84,295,62,357,754
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Plateau,8,14,25,47,168,10,178,311
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Rivers,6,4,5,15,49,15,64,125
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Sokoto,9,20,0,29,131,47,178,183
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Taraba,15,29,0,44,167,37,204,298
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Yobe,14,7,2,23,106,36,142,216
+Q4 2017,road transport 4TH QUARTER 2017 DATA.xlsx,Zamfara,3,4,0,7,56,12,68,90
+Q1 2018,road transport q1 2018.xlsx,Abia,7,11,6,24,78,9,87,249
+Q1 2018,road transport q1 2018.xlsx,Adamawa,5,33,1,39,109,14,123,273
+Q1 2018,road transport q1 2018.xlsx,Akwa Ibom,4,10,10,24,30,6,36,137
+Q1 2018,road transport q1 2018.xlsx,Anambra,17,31,7,55,164,23,187,343
+Q1 2018,road transport q1 2018.xlsx,Bauchi,33,53,0,86,344,61,405,622
+Q1 2018,road transport q1 2018.xlsx,Bayelsa,1,2,1,4,6,3,9,18
+Q1 2018,road transport q1 2018.xlsx,Benue,15,20,41,76,224,21,245,361
+Q1 2018,road transport q1 2018.xlsx,Borno,2,6,0,8,42,3,45,63
+Q1 2018,road transport q1 2018.xlsx,Cross River,5,4,3,12,30,8,38,55
+Q1 2018,road transport q1 2018.xlsx,Delta,13,12,1,26,73,24,97,144
+Q1 2018,road transport q1 2018.xlsx,Ebonyi,24,30,6,60,109,35,144,337
+Q1 2018,road transport q1 2018.xlsx,Edo,14,33,9,56,268,33,301,608
+Q1 2018,road transport q1 2018.xlsx,Ekiti,6,11,1,18,49,14,63,116
+Q1 2018,road transport q1 2018.xlsx,Enugu,14,15,5,34,127,22,149,359
+Q1 2018,road transport q1 2018.xlsx,FCT,53,181,40,274,618,72,690,1513
+Q1 2018,road transport q1 2018.xlsx,Gombe,8,30,1,39,102,13,115,216
+Q1 2018,road transport q1 2018.xlsx,Imo,8,24,3,35,125,20,145,251
+Q1 2018,road transport q1 2018.xlsx,Jigawa,60,44,0,104,413,90,503,713
+Q1 2018,road transport q1 2018.xlsx,Kaduna,71,120,7,198,701,150,851,1487
+Q1 2018,road transport q1 2018.xlsx,Kano,18,45,1,64,303,54,357,532
+Q1 2018,road transport q1 2018.xlsx,Katsina,15,50,0,65,410,34,444,713
+Q1 2018,road transport q1 2018.xlsx,Kebbi,4,24,2,30,63,11,74,109
+Q1 2018,road transport q1 2018.xlsx,Kogi,22,61,11,94,319,38,357,840
+Q1 2018,road transport q1 2018.xlsx,Kwara,27,39,5,71,273,63,336,523
+Q1 2018,road transport q1 2018.xlsx,Lagos,13,43,30,86,203,27,230,672
+Q1 2018,road transport q1 2018.xlsx,Nasarawa,30,35,66,131,534,45,579,877
+Q1 2018,road transport q1 2018.xlsx,Niger,26,92,5,123,419,58,477,821
+Q1 2018,road transport q1 2018.xlsx,Ogun,42,75,5,122,464,91,555,987
+Q1 2018,road transport q1 2018.xlsx,Ondo,39,67,11,117,370,65,435,897
+Q1 2018,road transport q1 2018.xlsx,Osun,24,43,2,69,313,37,350,743
+Q1 2018,road transport q1 2018.xlsx,Oyo,36,64,6,106,298,42,340,900
+Q1 2018,road transport q1 2018.xlsx,Plateau,11,16,34,61,287,25,312,479
+Q1 2018,road transport q1 2018.xlsx,Rivers,5,18,12,35,56,7,63,210
+Q1 2018,road transport q1 2018.xlsx,Sokoto,10,12,1,23,84,20,104,157
+Q1 2018,road transport q1 2018.xlsx,Taraba,8,20,2,30,101,9,110,172
+Q1 2018,road transport q1 2018.xlsx,Yobe,16,19,1,36,239,33,272,372
+Q1 2018,road transport q1 2018.xlsx,Zamfara,8,20,0,28,118,12,130,247
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Abia,3,11,0,14,64,12,76,171
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Adamawa,6,20,0,26,103,13,116,173
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Akwa Ibom,9,9,3,21,33,12,45,96
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Anambra,13,27,3,43,107,17,124,230
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Bauchi,28,67,1,96,494,59,553,816
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Bayelsa,4,11,8,23,40,6,46,123
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Benue,15,26,21,62,186,22,208,296
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Borno,5,8,0,13,72,20,92,120
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Cross River,4,9,1,14,32,5,37,77
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Delta,18,13,0,31,141,36,177,307
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Ebonyi,5,20,0,25,113,14,127,238
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Edo,18,27,2,47,197,40,237,447
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Ekiti,3,14,0,17,44,3,47,79
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Enugu,15,25,8,48,173,28,201,394
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,FCT,45,196,48,289,634,66,700,1737
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Gombe,7,49,1,57,172,17,189,322
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Imo,11,23,2,36,117,23,140,317
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Jigawa,38,42,1,81,145,74,219,459
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Kaduna,74,159,5,238,995,180,1175,1983
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Kano,28,85,2,115,384,47,431,763
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Katsina,18,53,0,71,361,57,418,566
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Kebbi,4,28,6,38,82,5,87,124
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Kogi,19,57,10,86,301,51,352,778
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Kwara,25,46,5,76,252,53,305,566
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Lagos,22,39,28,89,241,30,271,872
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Nasarawa,22,66,40,128,358,36,394,636
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Niger,42,79,5,126,385,75,460,847
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Ogun,42,89,18,149,485,72,557,1262
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Ondo,41,61,12,114,323,74,397,825
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Osun,11,31,1,43,215,22,237,442
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Oyo,42,59,4,105,308,66,374,732
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Plateau,6,22,35,63,225,6,231,454
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Rivers,5,14,12,31,50,5,55,169
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Sokoto,9,23,0,32,153,22,175,186
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Taraba,4,22,2,28,76,9,85,123
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Yobe,8,22,0,30,220,16,236,289
+Q2 2018,ROAD TRANSPORT Q2 2018.xlsx,Zamfara,13,26,1,40,156,38,194,301
+Q4 2018,road transport Data q4 2018.xlsx,Abia,6,15,1,22,101,8,109,231
+Q4 2018,road transport Data q4 2018.xlsx,Adamawa,8,27,2,37,106,12,118,188
+Q4 2018,road transport Data q4 2018.xlsx,Akwa Ibom,7,9,4,20,44,29,73,109
+Q4 2018,road transport Data q4 2018.xlsx,Anambra,9,25,1,35,140,14,154,338
+Q4 2018,road transport Data q4 2018.xlsx,Bauchi,33,51,0,84,419,71,490,706
+Q4 2018,road transport Data q4 2018.xlsx,Bayelsa,2,7,4,13,17,2,19,77
+Q4 2018,road transport Data q4 2018.xlsx,Benue,17,24,16,57,165,35,200,360
+Q4 2018,road transport Data q4 2018.xlsx,Borno,7,8,0,15,56,28,84,115
+Q4 2018,road transport Data q4 2018.xlsx,Cross River,11,12,0,23,65,18,83,131
+Q4 2018,road transport Data q4 2018.xlsx,Delta,27,13,2,42,129,41,170,266
+Q4 2018,road transport Data q4 2018.xlsx,Ebonyi,11,14,2,27,82,22,104,246
+Q4 2018,road transport Data q4 2018.xlsx,Edo,15,36,4,55,199,37,236,487
+Q4 2018,road transport Data q4 2018.xlsx,Ekiti,2,17,3,22,87,2,89,176
+Q4 2018,road transport Data q4 2018.xlsx,Enugu,17,37,5,59,198,40,238,643
+Q4 2018,road transport Data q4 2018.xlsx,FCT,46,151,37,234,526,77,603,1349
+Q4 2018,road transport Data q4 2018.xlsx,Gombe,9,63,2,74,222,30,252,396
+Q4 2018,road transport Data q4 2018.xlsx,Imo,11,19,5,35,118,20,138,288
+Q4 2018,road transport Data q4 2018.xlsx,Jigawa,60,44,0,104,227,94,321,525
+Q4 2018,road transport Data q4 2018.xlsx,Kaduna,85,125,5,215,958,185,1143,1941
+Q4 2018,road transport Data q4 2018.xlsx,Kano,30,60,1,91,392,69,461,681
+Q4 2018,road transport Data q4 2018.xlsx,Katsina,26,59,0,85,299,48,347,492
+Q4 2018,road transport Data q4 2018.xlsx,Kebbi,6,27,7,40,150,22,172,261
+Q4 2018,road transport Data q4 2018.xlsx,Kogi,25,49,7,81,217,47,264,607
+Q4 2018,road transport Data q4 2018.xlsx,Kwara,18,39,8,65,237,47,284,603
+Q4 2018,road transport Data q4 2018.xlsx,Lagos,16,56,20,92,139,30,169,665
+Q4 2018,road transport Data q4 2018.xlsx,Nasarawa,29,54,40,123,425,79,504,904
+Q4 2018,road transport Data q4 2018.xlsx,Niger,32,71,0,103,252,77,329,570
+Q4 2018,road transport Data q4 2018.xlsx,Ogun,38,85,22,145,493,67,560,1227
+Q4 2018,road transport Data q4 2018.xlsx,Ondo,29,73,14,116,264,41,305,840
+Q4 2018,road transport Data q4 2018.xlsx,Osun,24,37,2,63,281,50,331,532
+Q4 2018,road transport Data q4 2018.xlsx,Oyo,45,41,3,89,379,95,474,830
+Q4 2018,road transport Data q4 2018.xlsx,Plateau,10,30,27,67,185,15,200,492
+Q4 2018,road transport Data q4 2018.xlsx,Rivers,7,13,8,28,80,14,94,182
+Q4 2018,road transport Data q4 2018.xlsx,Sokoto,4,27,1,32,101,4,105,139
+Q4 2018,road transport Data q4 2018.xlsx,Taraba,7,45,2,54,131,7,138,278
+Q4 2018,road transport Data q4 2018.xlsx,Yobe,22,26,0,48,288,38,326,416
+Q4 2018,road transport Data q4 2018.xlsx,Zamfara,14,18,0,32,234,23,257,438
+Annual 2019,Road Transport 2019.xlsx,Abia,35,64,7,106,428,50,478,891
+Annual 2019,Road Transport 2019.xlsx,Adamawa,33,131,6,170,554,81,635,1044
+Annual 2019,Road Transport 2019.xlsx,Akwa Ibom,24,50,17,91,232,36,268,581
+Annual 2019,Road Transport 2019.xlsx,Anambra,55,109,28,192,461,98,559,1398
+Annual 2019,Road Transport 2019.xlsx,Bauchi,149,212,3,364,1765,349,2114,2944
+Annual 2019,Road Transport 2019.xlsx,Bayelsa,5,13,2,20,53,6,59,141
+Annual 2019,Road Transport 2019.xlsx,Benue,62,139,72,273,851,161,1012,1660
+Annual 2019,Road Transport 2019.xlsx,Borno,12,57,2,71,258,31,289,429
+Annual 2019,Road Transport 2019.xlsx,Cross River,33,55,15,103,233,64,297,528
+Annual 2019,Road Transport 2019.xlsx,Delta,63,108,31,202,541,94,635,1488
+Annual 2019,Road Transport 2019.xlsx,Ebonyi,46,61,10,117,361,71,432,1037
+Annual 2019,Road Transport 2019.xlsx,Edo,84,128,30,242,801,171,972,2148
+Annual 2019,Road Transport 2019.xlsx,Ekiti,14,63,12,89,264,32,296,625
+Annual 2019,Road Transport 2019.xlsx,Enugu,56,101,15,172,632,83,715,1553
+Annual 2019,Road Transport 2019.xlsx,FCT,178,767,236,1181,2513,262,2775,6679
+Annual 2019,Road Transport 2019.xlsx,Gombe,66,269,14,349,1113,159,1272,2092
+Annual 2019,Road Transport 2019.xlsx,Imo,47,80,11,138,438,67,505,1034
+Annual 2019,Road Transport 2019.xlsx,Jigawa,131,144,5,280,902,200,1102,1545
+Annual 2019,Road Transport 2019.xlsx,Kaduna,276,624,36,936,3743,484,4227,7669
+Annual 2019,Road Transport 2019.xlsx,Kano,100,258,12,370,1402,255,1657,2615
+Annual 2019,Road Transport 2019.xlsx,Katsina,83,263,5,351,1403,183,1586,2206
+Annual 2019,Road Transport 2019.xlsx,Kebbi,35,177,8,220,657,48,705,1034
+Annual 2019,Road Transport 2019.xlsx,Kogi,94,221,42,357,1235,193,1428,3519
+Annual 2019,Road Transport 2019.xlsx,Kwara,91,183,20,294,1150,197,1347,2323
+Annual 2019,Road Transport 2019.xlsx,Lagos,90,282,170,542,914,117,1031,3895
+Annual 2019,Road Transport 2019.xlsx,Nasarawa,106,265,134,505,1563,208,1771,2854
+Annual 2019,Road Transport 2019.xlsx,Niger,129,348,11,488,1768,303,2071,3325
+Annual 2019,Road Transport 2019.xlsx,Ogun,202,410,124,736,2205,364,2569,6041
+Annual 2019,Road Transport 2019.xlsx,Ondo,107,240,26,373,1135,177,1312,2906
+Annual 2019,Road Transport 2019.xlsx,Osun,82,143,2,227,1004,153,1157,2265
+Annual 2019,Road Transport 2019.xlsx,Oyo,148,292,27,467,1443,276,1719,3511
+Annual 2019,Road Transport 2019.xlsx,Plateau,36,99,77,212,678,68,746,1388
+Annual 2019,Road Transport 2019.xlsx,Rivers,21,72,45,138,288,26,314,918
+Annual 2019,Road Transport 2019.xlsx,Sokoto,38,124,3,165,582,80,662,1000
+Annual 2019,Road Transport 2019.xlsx,Taraba,33,156,1,190,535,55,590,964
+Annual 2019,Road Transport 2019.xlsx,Yobe,74,95,4,173,1027,132,1159,1645
+Annual 2019,Road Transport 2019.xlsx,Zamfara,58,108,2,168,849,149,998,1406
+Q2 2020,Road transport Q2 2020.xlsx,Abia,5,12,1,18,44,8,52,92
+Q2 2020,Road transport Q2 2020.xlsx,Adamawa,9,37,2,48,115,17,132,226
+Q2 2020,Road transport Q2 2020.xlsx,Akwa Ibom,1,11,6,18,20,1,21,67
+Q2 2020,Road transport Q2 2020.xlsx,Anambra,16,28,9,53,92,22,114,263
+Q2 2020,Road transport Q2 2020.xlsx,Bauchi,32,46,0,78,313,55,368,501
+Q2 2020,Road transport Q2 2020.xlsx,Bayelsa,2,4,0,6,8,5,13,27
+Q2 2020,Road transport Q2 2020.xlsx,Benue,12,67,3,82,232,19,251,314
+Q2 2020,Road transport Q2 2020.xlsx,Borno,1,2,1,4,13,4,17,22
+Q2 2020,Road transport Q2 2020.xlsx,Cross River,10,11,6,27,47,15,62,143
+Q2 2020,Road transport Q2 2020.xlsx,Delta,18,22,8,48,90,40,130,230
+Q2 2020,Road transport Q2 2020.xlsx,Ebonyi,4,5,2,11,25,5,30,46
+Q2 2020,Road transport Q2 2020.xlsx,Edo,20,30,11,61,163,51,214,363
+Q2 2020,Road transport Q2 2020.xlsx,Ekiti,1,10,1,12,21,1,22,42
+Q2 2020,Road transport Q2 2020.xlsx,Enugu,1,6,4,11,20,1,21,45
+Q2 2020,Road transport Q2 2020.xlsx,FCT,22,108,35,165,303,25,328,723
+Q2 2020,Road transport Q2 2020.xlsx,Gombe,5,19,1,25,49,8,57,108
+Q2 2020,Road transport Q2 2020.xlsx,Imo,1,12,2,15,34,1,35,61
+Q2 2020,Road transport Q2 2020.xlsx,Jigawa,9,34,1,44,146,13,159,262
+Q2 2020,Road transport Q2 2020.xlsx,Kaduna,48,120,9,177,552,67,619,1084
+Q2 2020,Road transport Q2 2020.xlsx,Kano,11,25,0,36,162,43,205,245
+Q2 2020,Road transport Q2 2020.xlsx,Katsina,15,53,2,70,187,28,215,335
+Q2 2020,Road transport Q2 2020.xlsx,Kebbi,16,55,3,74,254,29,283,353
+Q2 2020,Road transport Q2 2020.xlsx,Kogi,12,53,15,80,189,13,202,483
+Q2 2020,Road transport Q2 2020.xlsx,Kwara,31,35,6,72,332,77,409,660
+Q2 2020,Road transport Q2 2020.xlsx,Lagos,19,47,27,93,139,24,163,387
+Q2 2020,Road transport Q2 2020.xlsx,Nasarawa,16,88,3,107,240,26,266,398
+Q2 2020,Road transport Q2 2020.xlsx,Niger,11,55,5,71,245,34,279,376
+Q2 2020,Road transport Q2 2020.xlsx,Ogun,34,100,36,170,356,52,408,845
+Q2 2020,Road transport Q2 2020.xlsx,Ondo,16,29,7,52,134,22,156,346
+Q2 2020,Road transport Q2 2020.xlsx,Osun,18,23,4,45,112,15,127,256
+Q2 2020,Road transport Q2 2020.xlsx,Oyo,40,79,19,138,296,53,349,718
+Q2 2020,Road transport Q2 2020.xlsx,Plateau,5,33,1,39,93,13,106,189
+Q2 2020,Road transport Q2 2020.xlsx,Rivers,3,3,2,8,25,7,32,50
+Q2 2020,Road transport Q2 2020.xlsx,Sokoto,6,19,0,25,79,8,87,117
+Q2 2020,Road transport Q2 2020.xlsx,Taraba,8,27,1,36,118,11,129,202
+Q2 2020,Road transport Q2 2020.xlsx,Yobe,14,23,1,38,149,27,176,255
+Q2 2020,Road transport Q2 2020.xlsx,Zamfara,7,14,2,23,138,15,153,199
+Q3 2020,road transport Q3 2020.xlsx,Abia,4,20,4,28,61,7,68,150
+Q3 2020,road transport Q3 2020.xlsx,Adamawa,8,56,0,64,137,15,152,291
+Q3 2020,road transport Q3 2020.xlsx,Akwa Ibom,6,18,1,25,38,6,44,108
+Q3 2020,road transport Q3 2020.xlsx,Anambra,18,54,6,78,178,25,203,513
+Q3 2020,road transport Q3 2020.xlsx,Bauchi,32,70,2,104,390,71,461,689
+Q3 2020,road transport Q3 2020.xlsx,Bayelsa,2,1,0,3,6,11,17,21
+Q3 2020,road transport Q3 2020.xlsx,Benue,5,73,6,84,191,7,198,284
+Q3 2020,road transport Q3 2020.xlsx,Borno,3,10,0,13,42,9,51,73
+Q3 2020,road transport Q3 2020.xlsx,Cross River,13,18,3,34,63,34,97,162
+Q3 2020,road transport Q3 2020.xlsx,Delta,15,38,9,62,135,20,155,293
+Q3 2020,road transport Q3 2020.xlsx,Ebonyi,8,13,3,24,58,33,91,154
+Q3 2020,road transport Q3 2020.xlsx,Edo,18,32,11,61,107,27,134,341
+Q3 2020,road transport Q3 2020.xlsx,Ekiti,5,14,3,22,56,7,63,97
+Q3 2020,road transport Q3 2020.xlsx,Enugu,9,22,5,36,82,12,94,234
+Q3 2020,road transport Q3 2020.xlsx,FCT,51,190,70,311,527,68,595,1371
+Q3 2020,road transport Q3 2020.xlsx,Gombe,5,58,2,65,208,7,215,412
+Q3 2020,road transport Q3 2020.xlsx,Imo,14,9,2,25,81,25,106,232
+Q3 2020,road transport Q3 2020.xlsx,Jigawa,19,52,2,73,269,47,316,478
+Q3 2020,road transport Q3 2020.xlsx,Kaduna,56,152,11,219,609,102,711,1401
+Q3 2020,road transport Q3 2020.xlsx,Kano,22,83,4,109,380,30,410,611
+Q3 2020,road transport Q3 2020.xlsx,Katsina,13,35,2,50,148,31,179,241
+Q3 2020,road transport Q3 2020.xlsx,Kebbi,15,37,7,59,151,18,169,224
+Q3 2020,road transport Q3 2020.xlsx,Kogi,20,53,21,94,270,55,325,692
+Q3 2020,road transport Q3 2020.xlsx,Kwara,25,56,14,95,225,55,280,566
+Q3 2020,road transport Q3 2020.xlsx,Lagos,22,61,67,150,175,31,206,631
+Q3 2020,road transport Q3 2020.xlsx,Nasarawa,32,125,7,164,395,50,445,816
+Q3 2020,road transport Q3 2020.xlsx,Niger,42,100,5,147,443,65,508,829
+Q3 2020,road transport Q3 2020.xlsx,Ogun,54,136,49,239,512,88,600,1416
+Q3 2020,road transport Q3 2020.xlsx,Ondo,30,63,13,106,298,57,355,687
+Q3 2020,road transport Q3 2020.xlsx,Osun,26,65,15,106,239,45,284,608
+Q3 2020,road transport Q3 2020.xlsx,Oyo,43,89,11,143,319,64,383,805
+Q3 2020,road transport Q3 2020.xlsx,Plateau,12,54,7,73,162,18,180,361
+Q3 2020,road transport Q3 2020.xlsx,Rivers,2,12,5,19,38,3,41,100
+Q3 2020,road transport Q3 2020.xlsx,Sokoto,9,32,0,41,135,16,151,218
+Q3 2020,road transport Q3 2020.xlsx,Taraba,4,46,1,51,126,5,131,216
+Q3 2020,road transport Q3 2020.xlsx,Yobe,15,31,2,48,221,19,240,392
+Q3 2020,road transport Q3 2020.xlsx,Zamfara,13,27,1,41,176,53,229,305
+Q4 2020,Road Transport Data Q1_2026.xlsx,Abia,10,19,1,30,146,31,177,279
+Q4 2020,Road Transport Data Q1_2026.xlsx,Adamawa,14,63,0,77,234,36,270,443
+Q4 2020,Road Transport Data Q1_2026.xlsx,Akwa Ibom,6,13,3,22,28,7,35,89
+Q4 2020,Road Transport Data Q1_2026.xlsx,Anambra,14,41,17,72,152,20,172,526
+Q4 2020,Road Transport Data Q1_2026.xlsx,Bauchi,45,108,1,154,685,90,775,1182
+Q4 2020,Road Transport Data Q1_2026.xlsx,Bayelsa,0,1,0,1,3,0,3,3
+Q4 2020,Road Transport Data Q1_2026.xlsx,Benue,10,43,24,77,177,25,202,254
+Q4 2020,Road Transport Data Q1_2026.xlsx,Borno,8,17,0,25,67,16,83,118
+Q4 2020,Road Transport Data Q1_2026.xlsx,Cross River,9,19,5,33,65,11,76,164
+Q4 2020,Road Transport Data Q1_2026.xlsx,Delta,25,36,6,67,182,36,218,407
+Q4 2020,Road Transport Data Q1_2026.xlsx,Ebonyi,10,16,1,27,82,11,93,200
+Q4 2020,Road Transport Data Q1_2026.xlsx,Edo,20,29,6,55,118,32,150,311
+Q4 2020,Road Transport Data Q1_2026.xlsx,Ekiti,8,20,2,30,71,9,80,185
+Q4 2020,Road Transport Data Q1_2026.xlsx,Enugu,9,24,11,44,116,30,146,387
+Q4 2020,Road Transport Data Q1_2026.xlsx,FCT,71,182,59,312,572,90,662,1543
+Q4 2020,Road Transport Data Q1_2026.xlsx,Gombe,18,50,2,70,231,26,257,459
+Q4 2020,Road Transport Data Q1_2026.xlsx,Imo,9,20,2,31,91,15,106,230
+Q4 2020,Road Transport Data Q1_2026.xlsx,Jigawa,27,61,4,92,318,64,382,628
+Q4 2020,Road Transport Data Q1_2026.xlsx,Kaduna,93,175,13,281,1010,224,1234,2234
+Q4 2020,Road Transport Data Q1_2026.xlsx,Kano,54,46,2,102,499,194,693,1013
+Q4 2020,Road Transport Data Q1_2026.xlsx,Katsina,19,54,4,77,277,39,316,421
+Q4 2020,Road Transport Data Q1_2026.xlsx,Kebbi,21,33,4,58,222,56,278,387
+Q4 2020,Road Transport Data Q1_2026.xlsx,Kogi,23,82,17,122,335,55,390,851
+Q4 2020,Road Transport Data Q1_2026.xlsx,Kwara,26,64,12,102,313,60,373,694
+Q4 2020,Road Transport Data Q1_2026.xlsx,Lagos,14,61,38,113,181,21,202,602
+Q4 2020,Road Transport Data Q1_2026.xlsx,Nasarawa,42,112,46,200,513,65,578,961
+Q4 2020,Road Transport Data Q1_2026.xlsx,Niger,27,80,3,110,347,91,438,653
+Q4 2020,Road Transport Data Q1_2026.xlsx,Ogun,59,160,60,279,548,83,631,1678
+Q4 2020,Road Transport Data Q1_2026.xlsx,Ondo,49,56,9,114,320,84,404,899
+Q4 2020,Road Transport Data Q1_2026.xlsx,Osun,34,65,10,109,292,52,344,711
+Q4 2020,Road Transport Data Q1_2026.xlsx,Oyo,41,89,25,155,385,68,453,1120
+Q4 2020,Road Transport Data Q1_2026.xlsx,Plateau,8,20,17,45,123,17,140,255
+Q4 2020,Road Transport Data Q1_2026.xlsx,Rivers,3,18,4,25,77,6,83,194
+Q4 2020,Road Transport Data Q1_2026.xlsx,Sokoto,12,20,0,32,138,47,185,228
+Q4 2020,Road Transport Data Q1_2026.xlsx,Taraba,5,53,1,59,149,7,156,284
+Q4 2020,Road Transport Data Q1_2026.xlsx,Yobe,24,30,2,56,383,60,443,602
+Q4 2020,Road Transport Data Q1_2026.xlsx,Zamfara,18,37,0,55,252,40,292,475
+Q1 2021,Road Transport Data Q1_2026.xlsx,Abia,16,23,5,44,119,35,154,289
+Q1 2021,Road Transport Data Q1_2026.xlsx,Adamawa,11,73,0,84,251,21,272,437
+Q1 2021,Road Transport Data Q1_2026.xlsx,Akwa Ibom,7,12,3,22,35,12,47,117
+Q1 2021,Road Transport Data Q1_2026.xlsx,Anambra,9,55,16,80,147,9,156,575
+Q1 2021,Road Transport Data Q1_2026.xlsx,Bauchi,52,78,1,131,634,115,749,1138
+Q1 2021,Road Transport Data Q1_2026.xlsx,Bayelsa,0,6,1,7,15,0,15,29
+Q1 2021,Road Transport Data Q1_2026.xlsx,Benue,10,27,15,52,123,15,138,187
+Q1 2021,Road Transport Data Q1_2026.xlsx,Borno,8,23,0,31,78,24,102,149
+Q1 2021,Road Transport Data Q1_2026.xlsx,Cross River,12,13,0,25,50,30,80,135
+Q1 2021,Road Transport Data Q1_2026.xlsx,Delta,21,39,11,71,196,51,247,482
+Q1 2021,Road Transport Data Q1_2026.xlsx,Ebonyi,10,19,2,31,121,27,148,274
+Q1 2021,Road Transport Data Q1_2026.xlsx,Edo,20,30,6,56,140,51,191,386
+Q1 2021,Road Transport Data Q1_2026.xlsx,Ekiti,10,19,2,31,101,13,114,175
+Q1 2021,Road Transport Data Q1_2026.xlsx,Enugu,24,36,6,66,222,37,259,505
+Q1 2021,Road Transport Data Q1_2026.xlsx,FCT,41,177,60,278,518,56,574,1289
+Q1 2021,Road Transport Data Q1_2026.xlsx,Gombe,11,59,2,72,232,31,263,388
+Q1 2021,Road Transport Data Q1_2026.xlsx,Imo,7,7,2,16,71,17,88,116
+Q1 2021,Road Transport Data Q1_2026.xlsx,Jigawa,15,50,2,67,264,35,299,443
+Q1 2021,Road Transport Data Q1_2026.xlsx,Kaduna,104,147,5,256,1149,196,1345,2151
+Q1 2021,Road Transport Data Q1_2026.xlsx,Kano,33,100,4,137,604,100,704,1013
+Q1 2021,Road Transport Data Q1_2026.xlsx,Katsina,19,52,0,71,287,29,316,469
+Q1 2021,Road Transport Data Q1_2026.xlsx,Kebbi,13,31,0,44,139,21,160,263
+Q1 2021,Road Transport Data Q1_2026.xlsx,Kogi,38,83,22,143,425,94,519,1361
+Q1 2021,Road Transport Data Q1_2026.xlsx,Kwara,25,62,13,100,369,69,438,680
+Q1 2021,Road Transport Data Q1_2026.xlsx,Lagos,23,73,55,151,243,26,269,709
+Q1 2021,Road Transport Data Q1_2026.xlsx,Nasarawa,37,100,39,176,452,77,529,931
+Q1 2021,Road Transport Data Q1_2026.xlsx,Niger,25,82,1,108,492,93,585,809
+Q1 2021,Road Transport Data Q1_2026.xlsx,Ogun,58,173,68,299,670,82,752,1908
+Q1 2021,Road Transport Data Q1_2026.xlsx,Ondo,32,76,7,115,290,43,333,752
+Q1 2021,Road Transport Data Q1_2026.xlsx,Osun,22,72,11,105,317,43,360,749
+Q1 2021,Road Transport Data Q1_2026.xlsx,Oyo,56,107,13,176,399,103,502,1169
+Q1 2021,Road Transport Data Q1_2026.xlsx,Plateau,10,25,13,48,130,15,145,251
+Q1 2021,Road Transport Data Q1_2026.xlsx,Rivers,3,16,2,21,54,4,58,118
+Q1 2021,Road Transport Data Q1_2026.xlsx,Sokoto,15,22,0,37,119,33,152,205
+Q1 2021,Road Transport Data Q1_2026.xlsx,Taraba,8,58,1,67,213,12,225,315
+Q1 2021,Road Transport Data Q1_2026.xlsx,Yobe,17,24,1,42,235,35,270,379
+Q1 2021,Road Transport Data Q1_2026.xlsx,Zamfara,8,33,0,41,153,14,167,235
+Q2 2021,Road Transport Data Q1_2026.xlsx,Abia,10,11,0,21,69,19,88,177
+Q2 2021,Road Transport Data Q1_2026.xlsx,Adamawa,11,76,3,90,280,21,301,468
+Q2 2021,Road Transport Data Q1_2026.xlsx,Akwa Ibom,6,9,1,16,32,10,42,87
+Q2 2021,Road Transport Data Q1_2026.xlsx,Anambra,15,31,20,66,138,18,156,418
+Q2 2021,Road Transport Data Q1_2026.xlsx,Bauchi,33,72,0,105,418,46,464,737
+Q2 2021,Road Transport Data Q1_2026.xlsx,Bayelsa,2,5,3,10,19,3,22,42
+Q2 2021,Road Transport Data Q1_2026.xlsx,Benue,7,59,3,69,170,19,189,236
+Q2 2021,Road Transport Data Q1_2026.xlsx,Borno,2,15,0,17,65,4,69,103
+Q2 2021,Road Transport Data Q1_2026.xlsx,Cross River,5,20,4,29,74,5,79,149
+Q2 2021,Road Transport Data Q1_2026.xlsx,Delta,9,28,4,41,136,16,152,311
+Q2 2021,Road Transport Data Q1_2026.xlsx,Ebonyi,9,19,1,29,82,15,97,185
+Q2 2021,Road Transport Data Q1_2026.xlsx,Edo,19,30,9,58,154,34,188,370
+Q2 2021,Road Transport Data Q1_2026.xlsx,Ekiti,13,23,5,41,98,20,118,252
+Q2 2021,Road Transport Data Q1_2026.xlsx,Enugu,13,34,19,66,157,22,179,453
+Q2 2021,Road Transport Data Q1_2026.xlsx,FCT,31,168,53,252,483,37,520,1273
+Q2 2021,Road Transport Data Q1_2026.xlsx,Gombe,15,76,2,93,239,28,267,427
+Q2 2021,Road Transport Data Q1_2026.xlsx,Imo,6,13,4,23,64,14,78,145
+Q2 2021,Road Transport Data Q1_2026.xlsx,Jigawa,22,41,0,63,370,46,416,499
+Q2 2021,Road Transport Data Q1_2026.xlsx,Kaduna,94,126,2,222,837,217,1054,1790
+Q2 2021,Road Transport Data Q1_2026.xlsx,Kano,22,47,1,70,286,57,343,480
+Q2 2021,Road Transport Data Q1_2026.xlsx,Katsina,20,19,0,39,148,40,188,229
+Q2 2021,Road Transport Data Q1_2026.xlsx,Kebbi,4,47,2,53,130,4,134,220
+Q2 2021,Road Transport Data Q1_2026.xlsx,Kogi,21,57,19,97,246,25,271,705
+Q2 2021,Road Transport Data Q1_2026.xlsx,Kwara,32,63,13,108,368,80,448,750
+Q2 2021,Road Transport Data Q1_2026.xlsx,Lagos,28,75,42,145,266,47,313,717
+Q2 2021,Road Transport Data Q1_2026.xlsx,Nasarawa,37,182,23,242,600,53,653,1106
+Q2 2021,Road Transport Data Q1_2026.xlsx,Niger,47,98,3,148,516,103,619,946
+Q2 2021,Road Transport Data Q1_2026.xlsx,Ogun,73,185,79,337,637,121,758,1980
+Q2 2021,Road Transport Data Q1_2026.xlsx,Ondo,32,68,14,114,299,47,346,772
+Q2 2021,Road Transport Data Q1_2026.xlsx,Osun,24,55,8,87,250,52,302,615
+Q2 2021,Road Transport Data Q1_2026.xlsx,Oyo,46,96,10,152,400,85,485,1009
+Q2 2021,Road Transport Data Q1_2026.xlsx,Plateau,13,68,18,99,283,23,306,579
+Q2 2021,Road Transport Data Q1_2026.xlsx,Rivers,4,16,6,26,65,6,71,142
+Q2 2021,Road Transport Data Q1_2026.xlsx,Sokoto,20,3,0,23,87,37,124,196
+Q2 2021,Road Transport Data Q1_2026.xlsx,Taraba,5,51,0,56,171,12,183,254
+Q2 2021,Road Transport Data Q1_2026.xlsx,Yobe,9,23,0,32,168,17,185,247
+Q2 2021,Road Transport Data Q1_2026.xlsx,Zamfara,18,26,2,46,213,50,263,386
+Q3 2021,Road Transport Data Q1_2026.xlsx,Abia,7,10,3,20,62,11,73,140
+Q3 2021,Road Transport Data Q1_2026.xlsx,Adamawa,14,58,8,80,208,26,234,391
+Q3 2021,Road Transport Data Q1_2026.xlsx,Akwa Ibom,1,8,4,13,18,1,19,75
+Q3 2021,Road Transport Data Q1_2026.xlsx,Anambra,12,39,11,62,142,17,159,411
+Q3 2021,Road Transport Data Q1_2026.xlsx,Bauchi,39,86,5,130,627,79,706,1010
+Q3 2021,Road Transport Data Q1_2026.xlsx,Bayelsa,3,9,7,19,23,8,31,72
+Q3 2021,Road Transport Data Q1_2026.xlsx,Benue,10,37,6,53,159,18,177,245
+Q3 2021,Road Transport Data Q1_2026.xlsx,Borno,2,14,1,17,110,3,113,188
+Q3 2021,Road Transport Data Q1_2026.xlsx,Cross River,8,26,3,37,144,15,159,229
+Q3 2021,Road Transport Data Q1_2026.xlsx,Delta,11,28,6,45,122,23,145,279
+Q3 2021,Road Transport Data Q1_2026.xlsx,Ebonyi,9,18,7,34,100,18,118,272
+Q3 2021,Road Transport Data Q1_2026.xlsx,Edo,19,36,11,66,158,33,191,419
+Q3 2021,Road Transport Data Q1_2026.xlsx,Ekiti,7,31,6,44,127,10,137,287
+Q3 2021,Road Transport Data Q1_2026.xlsx,Enugu,21,52,24,97,270,28,298,748
+Q3 2021,Road Transport Data Q1_2026.xlsx,FCT,44,199,64,307,562,57,619,1629
+Q3 2021,Road Transport Data Q1_2026.xlsx,Gombe,10,60,3,73,218,13,231,334
+Q3 2021,Road Transport Data Q1_2026.xlsx,Imo,9,15,3,27,85,16,101,251
+Q3 2021,Road Transport Data Q1_2026.xlsx,Jigawa,23,70,1,94,312,65,377,560
+Q3 2021,Road Transport Data Q1_2026.xlsx,Kaduna,58,111,5,174,684,144,828,1471
+Q3 2021,Road Transport Data Q1_2026.xlsx,Kano,15,17,0,32,131,53,184,283
+Q3 2021,Road Transport Data Q1_2026.xlsx,Katsina,15,3,0,18,98,33,131,138
+Q3 2021,Road Transport Data Q1_2026.xlsx,Kebbi,15,39,0,54,159,59,218,312
+Q3 2021,Road Transport Data Q1_2026.xlsx,Kogi,22,59,14,95,280,42,322,786
+Q3 2021,Road Transport Data Q1_2026.xlsx,Kwara,9,55,14,78,255,21,276,551
+Q3 2021,Road Transport Data Q1_2026.xlsx,Lagos,29,76,36,141,233,41,274,689
+Q3 2021,Road Transport Data Q1_2026.xlsx,Nasarawa,27,148,37,212,535,33,568,921
+Q3 2021,Road Transport Data Q1_2026.xlsx,Niger,64,151,4,219,577,150,727,1227
+Q3 2021,Road Transport Data Q1_2026.xlsx,Ogun,59,169,71,299,618,98,716,1889
+Q3 2021,Road Transport Data Q1_2026.xlsx,Ondo,31,62,3,96,251,51,302,580
+Q3 2021,Road Transport Data Q1_2026.xlsx,Osun,35,57,13,105,324,82,406,866
+Q3 2021,Road Transport Data Q1_2026.xlsx,Oyo,34,93,10,137,344,58,402,888
+Q3 2021,Road Transport Data Q1_2026.xlsx,Plateau,13,56,8,77,249,25,274,417
+Q3 2021,Road Transport Data Q1_2026.xlsx,Rivers,8,17,6,31,88,23,111,208
+Q3 2021,Road Transport Data Q1_2026.xlsx,Sokoto,10,14,3,27,78,15,93,175
+Q3 2021,Road Transport Data Q1_2026.xlsx,Taraba,2,43,0,45,128,3,131,211
+Q3 2021,Road Transport Data Q1_2026.xlsx,Yobe,21,29,5,55,292,41,333,502
+Q3 2021,Road Transport Data Q1_2026.xlsx,Zamfara,7,13,1,21,56,19,75,110
+Q4 2021,Road Transport Data Q1_2026.xlsx,Abia,3,12,6,21,57,3,60,177
+Q4 2021,Road Transport Data Q1_2026.xlsx,Adamawa,17,54,5,76,191,25,216,423
+Q4 2021,Road Transport Data Q1_2026.xlsx,Akwa Ibom,7,13,2,22,39,10,49,98
+Q4 2021,Road Transport Data Q1_2026.xlsx,Anambra,24,25,10,59,156,45,201,577
+Q4 2021,Road Transport Data Q1_2026.xlsx,Bauchi,64,149,4,217,882,156,1038,1600
+Q4 2021,Road Transport Data Q1_2026.xlsx,Bayelsa,3,9,0,12,37,24,61,80
+Q4 2021,Road Transport Data Q1_2026.xlsx,Benue,6,44,3,53,123,9,132,165
+Q4 2021,Road Transport Data Q1_2026.xlsx,Borno,4,17,0,21,70,5,75,152
+Q4 2021,Road Transport Data Q1_2026.xlsx,Cross River,15,31,8,54,133,20,153,248
+Q4 2021,Road Transport Data Q1_2026.xlsx,Delta,21,28,9,58,172,30,202,452
+Q4 2021,Road Transport Data Q1_2026.xlsx,Ebonyi,14,13,3,30,87,29,116,171
+Q4 2021,Road Transport Data Q1_2026.xlsx,Edo,24,31,8,63,125,40,165,397
+Q4 2021,Road Transport Data Q1_2026.xlsx,Ekiti,3,17,7,27,62,5,67,178
+Q4 2021,Road Transport Data Q1_2026.xlsx,Enugu,16,29,11,56,134,21,155,348
+Q4 2021,Road Transport Data Q1_2026.xlsx,FCT,50,190,40,280,621,66,687,1424
+Q4 2021,Road Transport Data Q1_2026.xlsx,Gombe,17,71,2,90,256,30,286,472
+Q4 2021,Road Transport Data Q1_2026.xlsx,Imo,11,25,1,37,130,22,152,328
+Q4 2021,Road Transport Data Q1_2026.xlsx,Jigawa,34,94,1,129,510,62,572,858
+Q4 2021,Road Transport Data Q1_2026.xlsx,Kaduna,60,112,5,177,691,120,811,1436
+Q4 2021,Road Transport Data Q1_2026.xlsx,Kano,21,19,0,40,190,40,230,385
+Q4 2021,Road Transport Data Q1_2026.xlsx,Katsina,6,4,0,10,38,13,51,73
+Q4 2021,Road Transport Data Q1_2026.xlsx,Kebbi,16,44,2,62,248,28,276,378
+Q4 2021,Road Transport Data Q1_2026.xlsx,Kogi,36,84,17,137,428,68,496,1207
+Q4 2021,Road Transport Data Q1_2026.xlsx,Kwara,35,63,10,108,365,76,441,782
+Q4 2021,Road Transport Data Q1_2026.xlsx,Lagos,24,84,51,159,262,43,305,751
+Q4 2021,Road Transport Data Q1_2026.xlsx,Nasarawa,44,207,12,263,686,59,745,1417
+Q4 2021,Road Transport Data Q1_2026.xlsx,Niger,50,129,1,180,759,108,867,1377
+Q4 2021,Road Transport Data Q1_2026.xlsx,Ogun,71,169,46,286,633,129,762,1920
+Q4 2021,Road Transport Data Q1_2026.xlsx,Ondo,39,78,17,134,247,62,309,797
+Q4 2021,Road Transport Data Q1_2026.xlsx,Osun,27,64,16,107,302,63,365,813
+Q4 2021,Road Transport Data Q1_2026.xlsx,Oyo,53,98,12,163,494,93,587,1213
+Q4 2021,Road Transport Data Q1_2026.xlsx,Plateau,17,51,6,74,261,34,295,529
+Q4 2021,Road Transport Data Q1_2026.xlsx,Rivers,11,12,4,27,135,23,158,239
+Q4 2021,Road Transport Data Q1_2026.xlsx,Sokoto,13,22,0,35,146,25,171,224
+Q4 2021,Road Transport Data Q1_2026.xlsx,Taraba,9,61,0,70,178,9,187,320
+Q4 2021,Road Transport Data Q1_2026.xlsx,Yobe,14,30,1,45,188,25,213,332
+Q4 2021,Road Transport Data Q1_2026.xlsx,Zamfara,9,16,0,25,135,32,167,249
+Q1 2022,Road Transport Data Q1_2026.xlsx,Abia,8,20,5,33,144,13,157,260
+Q1 2022,Road Transport Data Q1_2026.xlsx,Adamawa,17,61,1,79,245,61,306,488
+Q1 2022,Road Transport Data Q1_2026.xlsx,Akwa Ibom,7,8,1,16,35,7,42,84
+Q1 2022,Road Transport Data Q1_2026.xlsx,Anambra,15,20,3,38,103,22,125,376
+Q1 2022,Road Transport Data Q1_2026.xlsx,Bauchi,40,99,1,140,499,73,572,1105
+Q1 2022,Road Transport Data Q1_2026.xlsx,Bayelsa,2,16,5,23,61,2,63,140
+Q1 2022,Road Transport Data Q1_2026.xlsx,Benue,18,52,4,74,221,27,248,461
+Q1 2022,Road Transport Data Q1_2026.xlsx,Borno,9,16,0,25,114,25,139,187
+Q1 2022,Road Transport Data Q1_2026.xlsx,Cross River,5,13,3,21,71,8,79,135
+Q1 2022,Road Transport Data Q1_2026.xlsx,Delta,30,44,7,81,227,62,289,568
+Q1 2022,Road Transport Data Q1_2026.xlsx,Ebonyi,11,17,5,33,87,22,109,217
+Q1 2022,Road Transport Data Q1_2026.xlsx,Edo,21,42,14,77,176,54,230,569
+Q1 2022,Road Transport Data Q1_2026.xlsx,Ekiti,3,14,2,19,35,3,38,74
+Q1 2022,Road Transport Data Q1_2026.xlsx,Enugu,21,28,8,57,211,38,249,600
+Q1 2022,Road Transport Data Q1_2026.xlsx,FCT,43,186,90,319,467,56,523,1609
+Q1 2022,Road Transport Data Q1_2026.xlsx,Gombe,10,63,0,73,274,16,290,415
+Q1 2022,Road Transport Data Q1_2026.xlsx,Imo,7,16,3,26,54,17,71,134
+Q1 2022,Road Transport Data Q1_2026.xlsx,Jigawa,18,83,1,102,417,37,454,724
+Q1 2022,Road Transport Data Q1_2026.xlsx,Kaduna,82,106,9,197,887,197,1084,1818
+Q1 2022,Road Transport Data Q1_2026.xlsx,Kano,42,48,2,92,417,138,555,782
+Q1 2022,Road Transport Data Q1_2026.xlsx,Katsina,12,1,0,13,76,37,113,143
+Q1 2022,Road Transport Data Q1_2026.xlsx,Kebbi,7,46,4,57,229,22,251,350
+Q1 2022,Road Transport Data Q1_2026.xlsx,Kogi,41,86,15,142,474,95,569,1449
+Q1 2022,Road Transport Data Q1_2026.xlsx,Kwara,32,55,7,94,315,86,401,635
+Q1 2022,Road Transport Data Q1_2026.xlsx,Lagos,25,98,75,198,276,48,324,1118
+Q1 2022,Road Transport Data Q1_2026.xlsx,Nasarawa,47,189,11,247,556,70,626,1225
+Q1 2022,Road Transport Data Q1_2026.xlsx,Niger,62,80,4,146,754,155,909,1580
+Q1 2022,Road Transport Data Q1_2026.xlsx,Ogun,63,158,47,268,656,126,782,1915
+Q1 2022,Road Transport Data Q1_2026.xlsx,Ondo,33,82,12,127,355,54,409,1038
+Q1 2022,Road Transport Data Q1_2026.xlsx,Osun,23,67,12,102,376,29,405,883
+Q1 2022,Road Transport Data Q1_2026.xlsx,Oyo,46,113,14,173,540,73,613,1337
+Q1 2022,Road Transport Data Q1_2026.xlsx,Plateau,22,51,0,73,270,36,306,508
+Q1 2022,Road Transport Data Q1_2026.xlsx,Rivers,5,19,5,29,58,7,65,157
+Q1 2022,Road Transport Data Q1_2026.xlsx,Sokoto,8,17,2,27,103,13,116,231
+Q1 2022,Road Transport Data Q1_2026.xlsx,Taraba,14,56,1,71,248,32,280,420
+Q1 2022,Road Transport Data Q1_2026.xlsx,Yobe,17,9,0,26,133,63,196,272
+Q1 2022,Road Transport Data Q1_2026.xlsx,Zamfara,5,21,1,27,130,10,140,185
+Q2 2022,Road Transport Data Q1_2026.xlsx,Abia,10,13,6,29,107,23,130,224
+Q2 2022,Road Transport Data Q1_2026.xlsx,Adamawa,13,50,1,64,176,25,201,345
+Q2 2022,Road Transport Data Q1_2026.xlsx,Akwa Ibom,9,15,4,28,63,12,75,125
+Q2 2022,Road Transport Data Q1_2026.xlsx,Anambra,11,11,7,29,45,18,63,160
+Q2 2022,Road Transport Data Q1_2026.xlsx,Bauchi,27,61,2,90,351,79,430,652
+Q2 2022,Road Transport Data Q1_2026.xlsx,Bayelsa,1,11,3,15,25,4,29,82
+Q2 2022,Road Transport Data Q1_2026.xlsx,Benue,26,58,0,84,273,51,324,559
+Q2 2022,Road Transport Data Q1_2026.xlsx,Borno,3,10,0,13,57,7,64,94
+Q2 2022,Road Transport Data Q1_2026.xlsx,Cross River,14,14,1,29,60,18,78,115
+Q2 2022,Road Transport Data Q1_2026.xlsx,Delta,23,30,13,66,173,32,205,390
+Q2 2022,Road Transport Data Q1_2026.xlsx,Ebonyi,8,15,2,25,76,10,86,171
+Q2 2022,Road Transport Data Q1_2026.xlsx,Edo,21,31,6,58,207,36,243,447
+Q2 2022,Road Transport Data Q1_2026.xlsx,Ekiti,7,17,7,31,58,13,71,174
+Q2 2022,Road Transport Data Q1_2026.xlsx,Enugu,16,43,11,70,215,24,239,491
+Q2 2022,Road Transport Data Q1_2026.xlsx,FCT,80,353,105,538,1028,111,1139,2664
+Q2 2022,Road Transport Data Q1_2026.xlsx,Gombe,13,67,1,81,199,35,234,357
+Q2 2022,Road Transport Data Q1_2026.xlsx,Imo,5,13,2,20,46,9,55,94
+Q2 2022,Road Transport Data Q1_2026.xlsx,Jigawa,13,74,1,88,333,46,379,594
+Q2 2022,Road Transport Data Q1_2026.xlsx,Kaduna,73,106,2,181,717,177,894,1586
+Q2 2022,Road Transport Data Q1_2026.xlsx,Kano,37,53,1,91,406,74,480,683
+Q2 2022,Road Transport Data Q1_2026.xlsx,Katsina,14,12,0,26,131,22,153,197
+Q2 2022,Road Transport Data Q1_2026.xlsx,Kebbi,10,29,0,39,138,13,151,180
+Q2 2022,Road Transport Data Q1_2026.xlsx,Kogi,35,83,21,139,395,81,476,1242
+Q2 2022,Road Transport Data Q1_2026.xlsx,Kwara,39,42,12,93,342,67,409,727
+Q2 2022,Road Transport Data Q1_2026.xlsx,Lagos,23,74,51,148,209,32,241,720
+Q2 2022,Road Transport Data Q1_2026.xlsx,Nasarawa,37,191,9,237,602,65,667,1286
+Q2 2022,Road Transport Data Q1_2026.xlsx,Niger,34,92,2,128,456,75,531,855
+Q2 2022,Road Transport Data Q1_2026.xlsx,Ogun,54,150,35,239,595,90,685,1586
+Q2 2022,Road Transport Data Q1_2026.xlsx,Ondo,25,74,15,114,244,35,279,529
+Q2 2022,Road Transport Data Q1_2026.xlsx,Osun,15,56,7,78,245,20,265,588
+Q2 2022,Road Transport Data Q1_2026.xlsx,Oyo,51,107,13,171,378,64,442,1084
+Q2 2022,Road Transport Data Q1_2026.xlsx,Plateau,21,37,4,62,184,39,223,627
+Q2 2022,Road Transport Data Q1_2026.xlsx,Rivers,6,10,6,22,54,6,60,165
+Q2 2022,Road Transport Data Q1_2026.xlsx,Sokoto,17,12,2,31,126,68,194,248
+Q2 2022,Road Transport Data Q1_2026.xlsx,Taraba,7,57,2,66,162,9,171,294
+Q2 2022,Road Transport Data Q1_2026.xlsx,Yobe,18,13,0,31,192,35,227,271
+Q2 2022,Road Transport Data Q1_2026.xlsx,Zamfara,7,21,0,28,78,13,91,175
+Q3 2022,Road Transport Data Q1_2026.xlsx,Abia,5,17,2,24,101,9,110,226
+Q3 2022,Road Transport Data Q1_2026.xlsx,Adamawa,3,27,2,32,72,3,75,141
+Q3 2022,Road Transport Data Q1_2026.xlsx,Akwa Ibom,8,13,1,22,55,9,64,126
+Q3 2022,Road Transport Data Q1_2026.xlsx,Anambra,15,20,7,42,103,20,123,301
+Q3 2022,Road Transport Data Q1_2026.xlsx,Bauchi,29,95,5,129,436,94,530,855
+Q3 2022,Road Transport Data Q1_2026.xlsx,Bayelsa,1,7,4,12,16,1,17,73
+Q3 2022,Road Transport Data Q1_2026.xlsx,Benue,9,57,4,70,227,16,243,404
+Q3 2022,Road Transport Data Q1_2026.xlsx,Borno,7,18,0,25,154,22,176,222
+Q3 2022,Road Transport Data Q1_2026.xlsx,Cross River,9,14,5,28,48,17,65,140
+Q3 2022,Road Transport Data Q1_2026.xlsx,Delta,11,28,5,44,137,25,162,255
+Q3 2022,Road Transport Data Q1_2026.xlsx,Ebonyi,11,37,6,54,85,17,102,313
+Q3 2022,Road Transport Data Q1_2026.xlsx,Edo,20,31,9,60,133,28,161,487
+Q3 2022,Road Transport Data Q1_2026.xlsx,Ekiti,7,12,1,20,46,16,62,100
+Q3 2022,Road Transport Data Q1_2026.xlsx,Enugu,12,32,4,48,177,18,195,400
+Q3 2022,Road Transport Data Q1_2026.xlsx,FCT,56,314,94,464,784,109,893,2399
+Q3 2022,Road Transport Data Q1_2026.xlsx,Gombe,6,49,3,58,165,9,174,298
+Q3 2022,Road Transport Data Q1_2026.xlsx,Imo,3,12,2,17,45,4,49,145
+Q3 2022,Road Transport Data Q1_2026.xlsx,Jigawa,22,124,1,147,503,46,549,842
+Q3 2022,Road Transport Data Q1_2026.xlsx,Kaduna,64,120,8,192,744,164,908,1462
+Q3 2022,Road Transport Data Q1_2026.xlsx,Kano,34,65,5,104,330,57,387,631
+Q3 2022,Road Transport Data Q1_2026.xlsx,Katsina,26,28,0,54,221,77,298,417
+Q3 2022,Road Transport Data Q1_2026.xlsx,Kebbi,16,36,0,52,154,39,193,259
+Q3 2022,Road Transport Data Q1_2026.xlsx,Kogi,21,72,17,110,305,36,341,838
+Q3 2022,Road Transport Data Q1_2026.xlsx,Kwara,17,62,1,80,267,30,297,643
+Q3 2022,Road Transport Data Q1_2026.xlsx,Lagos,20,74,52,146,201,57,258,699
+Q3 2022,Road Transport Data Q1_2026.xlsx,Nasarawa,36,195,10,241,626,78,704,1210
+Q3 2022,Road Transport Data Q1_2026.xlsx,Niger,19,100,5,124,308,41,349,546
+Q3 2022,Road Transport Data Q1_2026.xlsx,Ogun,69,175,62,306,718,102,820,1817
+Q3 2022,Road Transport Data Q1_2026.xlsx,Ondo,34,99,6,139,356,59,415,1034
+Q3 2022,Road Transport Data Q1_2026.xlsx,Osun,10,80,5,95,327,30,357,823
+Q3 2022,Road Transport Data Q1_2026.xlsx,Oyo,45,115,6,166,514,84,598,1243
+Q3 2022,Road Transport Data Q1_2026.xlsx,Plateau,16,51,13,80,227,32,259,552
+Q3 2022,Road Transport Data Q1_2026.xlsx,Rivers,8,9,4,21,42,9,51,204
+Q3 2022,Road Transport Data Q1_2026.xlsx,Sokoto,24,23,1,48,146,38,184,256
+Q3 2022,Road Transport Data Q1_2026.xlsx,Taraba,5,75,1,81,217,8,225,435
+Q3 2022,Road Transport Data Q1_2026.xlsx,Yobe,17,27,4,48,191,60,251,365
+Q3 2022,Road Transport Data Q1_2026.xlsx,Zamfara,5,24,0,29,77,12,89,157
+Q4 2022,Road Transport Data Q1_2026.xlsx,Abia,7,13,13,33,89,7,96,209
+Q4 2022,Road Transport Data Q1_2026.xlsx,Adamawa,7,27,0,34,117,17,134,213
+Q4 2022,Road Transport Data Q1_2026.xlsx,Akwa Ibom,7,14,2,23,75,15,90,164
+Q4 2022,Road Transport Data Q1_2026.xlsx,Anambra,10,20,10,40,121,14,135,344
+Q4 2022,Road Transport Data Q1_2026.xlsx,Bauchi,42,79,1,122,523,93,616,888
+Q4 2022,Road Transport Data Q1_2026.xlsx,Bayelsa,1,5,2,8,17,1,18,27
+Q4 2022,Road Transport Data Q1_2026.xlsx,Benue,20,49,4,73,225,24,249,395
+Q4 2022,Road Transport Data Q1_2026.xlsx,Borno,10,28,1,39,207,66,273,375
+Q4 2022,Road Transport Data Q1_2026.xlsx,Cross River,12,21,6,39,81,21,102,257
+Q4 2022,Road Transport Data Q1_2026.xlsx,Delta,17,25,6,48,174,30,204,306
+Q4 2022,Road Transport Data Q1_2026.xlsx,Ebonyi,9,39,7,55,118,19,137,368
+Q4 2022,Road Transport Data Q1_2026.xlsx,Edo,15,34,14,63,142,23,165,487
+Q4 2022,Road Transport Data Q1_2026.xlsx,Ekiti,8,10,1,19,40,9,49,101
+Q4 2022,Road Transport Data Q1_2026.xlsx,Enugu,12,41,3,56,157,19,176,481
+Q4 2022,Road Transport Data Q1_2026.xlsx,FCT,79,345,58,482,791,127,918,2103
+Q4 2022,Road Transport Data Q1_2026.xlsx,Gombe,27,84,4,115,363,47,410,656
+Q4 2022,Road Transport Data Q1_2026.xlsx,Imo,9,21,1,31,97,21,118,235
+Q4 2022,Road Transport Data Q1_2026.xlsx,Jigawa,44,134,1,179,624,44,668,1043
+Q4 2022,Road Transport Data Q1_2026.xlsx,Kaduna,69,132,4,205,810,142,952,1728
+Q4 2022,Road Transport Data Q1_2026.xlsx,Kano,51,69,0,120,411,94,505,781
+Q4 2022,Road Transport Data Q1_2026.xlsx,Katsina,14,22,0,36,169,32,201,278
+Q4 2022,Road Transport Data Q1_2026.xlsx,Kebbi,16,28,0,44,186,43,229,391
+Q4 2022,Road Transport Data Q1_2026.xlsx,Kogi,40,88,10,138,413,81,494,1287
+Q4 2022,Road Transport Data Q1_2026.xlsx,Kwara,24,64,3,91,252,54,306,632
+Q4 2022,Road Transport Data Q1_2026.xlsx,Lagos,37,80,50,167,268,42,310,808
+Q4 2022,Road Transport Data Q1_2026.xlsx,Nasarawa,34,189,11,234,580,57,637,1216
+Q4 2022,Road Transport Data Q1_2026.xlsx,Niger,44,97,4,145,553,96,649,1075
+Q4 2022,Road Transport Data Q1_2026.xlsx,Ogun,56,192,53,301,663,77,740,1737
+Q4 2022,Road Transport Data Q1_2026.xlsx,Ondo,23,78,8,109,247,33,280,593
+Q4 2022,Road Transport Data Q1_2026.xlsx,Osun,19,73,9,101,319,39,358,795
+Q4 2022,Road Transport Data Q1_2026.xlsx,Oyo,53,108,4,165,423,84,507,984
+Q4 2022,Road Transport Data Q1_2026.xlsx,Plateau,18,56,10,84,254,29,283,522
+Q4 2022,Road Transport Data Q1_2026.xlsx,Rivers,7,10,9,26,43,16,59,156
+Q4 2022,Road Transport Data Q1_2026.xlsx,Sokoto,18,19,0,37,148,26,174,259
+Q4 2022,Road Transport Data Q1_2026.xlsx,Taraba,4,64,0,68,192,8,200,361
+Q4 2022,Road Transport Data Q1_2026.xlsx,Yobe,21,34,2,57,237,35,272,423
+Q4 2022,Road Transport Data Q1_2026.xlsx,Zamfara,11,19,0,30,103,23,126,174
+Q1 2023,Road Transport Data Q1_2026.xlsx,Abia,7,5,0,12,45,16,61,81
+Q1 2023,Road Transport Data Q1_2026.xlsx,Adamawa,13,40,0,53,152,20,172,272
+Q1 2023,Road Transport Data Q1_2026.xlsx,Akwa Ibom,3,6,0,9,16,3,19,32
+Q1 2023,Road Transport Data Q1_2026.xlsx,Anambra,4,8,3,15,76,3,79,161
+Q1 2023,Road Transport Data Q1_2026.xlsx,Bauchi,43,56,11,110,473,139,612,826
+Q1 2023,Road Transport Data Q1_2026.xlsx,Bayelsa,2,2,2,6,11,1,12,28
+Q1 2023,Road Transport Data Q1_2026.xlsx,Benue,3,27,7,37,84,4,88,226
+Q1 2023,Road Transport Data Q1_2026.xlsx,Borno,6,17,3,26,76,9,85,115
+Q1 2023,Road Transport Data Q1_2026.xlsx,Cross River,5,7,0,12,35,7,42,76
+Q1 2023,Road Transport Data Q1_2026.xlsx,Delta,12,7,3,22,87,34,121,174
+Q1 2023,Road Transport Data Q1_2026.xlsx,Ebonyi,9,30,10,49,131,14,145,366
+Q1 2023,Road Transport Data Q1_2026.xlsx,Edo,14,37,4,55,183,41,224,426
+Q1 2023,Road Transport Data Q1_2026.xlsx,Ekiti,1,14,7,22,48,2,50,120
+Q1 2023,Road Transport Data Q1_2026.xlsx,Enugu,10,23,4,37,99,21,120,237
+Q1 2023,Road Transport Data Q1_2026.xlsx,FCT,71,245,66,382,667,100,767,1663
+Q1 2023,Road Transport Data Q1_2026.xlsx,Gombe,12,48,1,61,240,26,266,394
+Q1 2023,Road Transport Data Q1_2026.xlsx,Imo,9,8,1,18,58,11,69,123
+Q1 2023,Road Transport Data Q1_2026.xlsx,Jigawa,23,105,1,129,400,26,426,717
+Q1 2023,Road Transport Data Q1_2026.xlsx,Kaduna,65,129,9,203,782,139,921,1730
+Q1 2023,Road Transport Data Q1_2026.xlsx,Kano,23,39,4,66,309,69,378,587
+Q1 2023,Road Transport Data Q1_2026.xlsx,Katsina,13,10,0,23,143,29,172,206
+Q1 2023,Road Transport Data Q1_2026.xlsx,Kebbi,9,18,0,27,128,62,190,252
+Q1 2023,Road Transport Data Q1_2026.xlsx,Kogi,30,61,6,97,313,64,377,718
+Q1 2023,Road Transport Data Q1_2026.xlsx,Kwara,28,60,3,91,328,54,382,663
+Q1 2023,Road Transport Data Q1_2026.xlsx,Lagos,18,60,35,113,230,40,270,613
+Q1 2023,Road Transport Data Q1_2026.xlsx,Nasarawa,18,118,7,143,315,23,338,565
+Q1 2023,Road Transport Data Q1_2026.xlsx,Niger,34,83,6,123,407,94,501,895
+Q1 2023,Road Transport Data Q1_2026.xlsx,Ogun,60,175,34,269,707,113,820,1742
+Q1 2023,Road Transport Data Q1_2026.xlsx,Ondo,23,71,5,99,239,43,282,618
+Q1 2023,Road Transport Data Q1_2026.xlsx,Osun,10,54,5,69,255,13,268,559
+Q1 2023,Road Transport Data Q1_2026.xlsx,Oyo,32,69,5,106,247,53,300,591
+Q1 2023,Road Transport Data Q1_2026.xlsx,Plateau,23,70,7,100,420,55,475,824
+Q1 2023,Road Transport Data Q1_2026.xlsx,Rivers,5,8,5,18,37,9,46,80
+Q1 2023,Road Transport Data Q1_2026.xlsx,Sokoto,9,9,0,18,69,40,109,148
+Q1 2023,Road Transport Data Q1_2026.xlsx,Taraba,8,47,0,55,201,24,225,397
+Q1 2023,Road Transport Data Q1_2026.xlsx,Yobe,14,23,1,38,215,26,241,338
+Q1 2023,Road Transport Data Q1_2026.xlsx,Zamfara,8,12,0,20,113,14,127,189
+Q2 2023,Road Transport Data Q1_2026.xlsx,Abia,3,6,3,12,22,3,25,78
+Q2 2023,Road Transport Data Q1_2026.xlsx,Adamawa,5,51,1,57,175,5,180,301
+Q2 2023,Road Transport Data Q1_2026.xlsx,Akwa Ibom,5,10,2,17,32,6,38,75
+Q2 2023,Road Transport Data Q1_2026.xlsx,Anambra,10,11,13,34,60,12,72,273
+Q2 2023,Road Transport Data Q1_2026.xlsx,Bauchi,33,66,1,100,399,84,483,656
+Q2 2023,Road Transport Data Q1_2026.xlsx,Bayelsa,2,5,0,7,30,8,38,53
+Q2 2023,Road Transport Data Q1_2026.xlsx,Benue,19,38,0,57,156,29,185,302
+Q2 2023,Road Transport Data Q1_2026.xlsx,Borno,9,43,2,54,164,13,177,315
+Q2 2023,Road Transport Data Q1_2026.xlsx,Cross River,9,15,3,27,85,22,107,206
+Q2 2023,Road Transport Data Q1_2026.xlsx,Delta,9,13,6,28,84,17,101,224
+Q2 2023,Road Transport Data Q1_2026.xlsx,Ebonyi,15,29,4,48,97,43,140,294
+Q2 2023,Road Transport Data Q1_2026.xlsx,Edo,27,28,16,71,222,50,272,724
+Q2 2023,Road Transport Data Q1_2026.xlsx,Ekiti,6,17,5,28,51,9,60,117
+Q2 2023,Road Transport Data Q1_2026.xlsx,Enugu,13,25,6,44,129,40,169,284
+Q2 2023,Road Transport Data Q1_2026.xlsx,FCT,52,214,54,320,653,65,718,1713
+Q2 2023,Road Transport Data Q1_2026.xlsx,Gombe,17,42,1,60,220,30,250,388
+Q2 2023,Road Transport Data Q1_2026.xlsx,Imo,6,11,3,20,37,8,45,120
+Q2 2023,Road Transport Data Q1_2026.xlsx,Jigawa,29,77,1,107,291,53,344,591
+Q2 2023,Road Transport Data Q1_2026.xlsx,Kaduna,61,117,12,190,755,119,874,1489
+Q2 2023,Road Transport Data Q1_2026.xlsx,Kano,22,60,5,87,272,46,318,556
+Q2 2023,Road Transport Data Q1_2026.xlsx,Katsina,17,20,0,37,131,34,165,242
+Q2 2023,Road Transport Data Q1_2026.xlsx,Kebbi,10,25,2,37,89,24,113,207
+Q2 2023,Road Transport Data Q1_2026.xlsx,Kogi,31,68,8,107,360,57,417,995
+Q2 2023,Road Transport Data Q1_2026.xlsx,Kwara,18,55,4,77,288,37,325,633
+Q2 2023,Road Transport Data Q1_2026.xlsx,Lagos,35,58,45,138,209,52,261,689
+Q2 2023,Road Transport Data Q1_2026.xlsx,Nasarawa,31,167,10,208,532,55,587,1108
+Q2 2023,Road Transport Data Q1_2026.xlsx,Niger,39,107,4,150,499,78,577,1042
+Q2 2023,Road Transport Data Q1_2026.xlsx,Ogun,67,172,44,283,621,97,718,1777
+Q2 2023,Road Transport Data Q1_2026.xlsx,Ondo,29,76,8,113,278,39,317,668
+Q2 2023,Road Transport Data Q1_2026.xlsx,Osun,18,58,13,89,230,54,284,639
+Q2 2023,Road Transport Data Q1_2026.xlsx,Oyo,55,83,6,144,370,94,464,779
+Q2 2023,Road Transport Data Q1_2026.xlsx,Plateau,11,46,4,61,194,33,227,400
+Q2 2023,Road Transport Data Q1_2026.xlsx,Rivers,8,10,4,22,34,11,45,116
+Q2 2023,Road Transport Data Q1_2026.xlsx,Sokoto,6,11,0,17,58,8,66,90
+Q2 2023,Road Transport Data Q1_2026.xlsx,Taraba,8,38,1,47,99,10,109,202
+Q2 2023,Road Transport Data Q1_2026.xlsx,Yobe,16,33,1,50,305,32,337,438
+Q2 2023,Road Transport Data Q1_2026.xlsx,Zamfara,5,14,0,19,146,32,178,142
+Q3 2023,Road Transport Data Q1_2026.xlsx,Abia,2,8,5,15,42,11,53,129
+Q3 2023,Road Transport Data Q1_2026.xlsx,Adamawa,5,26,1,32,89,6,95,160
+Q3 2023,Road Transport Data Q1_2026.xlsx,Akwa Ibom,2,6,0,8,14,3,17,22
+Q3 2023,Road Transport Data Q1_2026.xlsx,Anambra,10,18,6,34,90,19,109,252
+Q3 2023,Road Transport Data Q1_2026.xlsx,Bauchi,13,35,3,51,159,16,175,309
+Q3 2023,Road Transport Data Q1_2026.xlsx,Bayelsa,0,2,3,5,2,0,2,22
+Q3 2023,Road Transport Data Q1_2026.xlsx,Benue,10,45,0,55,176,13,189,320
+Q3 2023,Road Transport Data Q1_2026.xlsx,Borno,9,19,0,28,93,17,110,199
+Q3 2023,Road Transport Data Q1_2026.xlsx,Cross River,3,11,4,18,25,12,37,141
+Q3 2023,Road Transport Data Q1_2026.xlsx,Delta,15,11,4,30,63,15,78,154
+Q3 2023,Road Transport Data Q1_2026.xlsx,Ebonyi,7,12,0,19,39,10,49,104
+Q3 2023,Road Transport Data Q1_2026.xlsx,Edo,10,20,3,33,79,16,95,266
+Q3 2023,Road Transport Data Q1_2026.xlsx,Ekiti,10,15,4,29,53,23,76,146
+Q3 2023,Road Transport Data Q1_2026.xlsx,Enugu,13,16,3,32,96,31,127,248
+Q3 2023,Road Transport Data Q1_2026.xlsx,FCT,63,216,70,349,607,82,689,1824
+Q3 2023,Road Transport Data Q1_2026.xlsx,Gombe,7,29,4,40,140,11,151,302
+Q3 2023,Road Transport Data Q1_2026.xlsx,Imo,7,10,3,20,107,10,117,211
+Q3 2023,Road Transport Data Q1_2026.xlsx,Jigawa,12,52,0,64,217,21,238,386
+Q3 2023,Road Transport Data Q1_2026.xlsx,Kaduna,42,71,4,117,481,82,563,1038
+Q3 2023,Road Transport Data Q1_2026.xlsx,Kano,15,27,1,43,132,24,156,240
+Q3 2023,Road Transport Data Q1_2026.xlsx,Katsina,6,12,0,18,78,13,91,132
+Q3 2023,Road Transport Data Q1_2026.xlsx,Kebbi,0,10,0,10,14,0,14,21
+Q3 2023,Road Transport Data Q1_2026.xlsx,Kogi,27,58,11,96,355,52,407,815
+Q3 2023,Road Transport Data Q1_2026.xlsx,Kwara,23,43,7,73,222,51,273,506
+Q3 2023,Road Transport Data Q1_2026.xlsx,Lagos,18,64,24,106,164,34,198,508
+Q3 2023,Road Transport Data Q1_2026.xlsx,Nasarawa,23,128,11,162,411,37,448,826
+Q3 2023,Road Transport Data Q1_2026.xlsx,Niger,27,69,5,101,382,56,438,779
+Q3 2023,Road Transport Data Q1_2026.xlsx,Ogun,51,133,28,212,584,82,666,1479
+Q3 2023,Road Transport Data Q1_2026.xlsx,Ondo,26,38,4,68,161,44,205,433
+Q3 2023,Road Transport Data Q1_2026.xlsx,Osun,20,36,11,67,239,41,280,571
+Q3 2023,Road Transport Data Q1_2026.xlsx,Oyo,36,74,8,118,332,45,377,737
+Q3 2023,Road Transport Data Q1_2026.xlsx,Plateau,4,35,5,44,100,4,104,178
+Q3 2023,Road Transport Data Q1_2026.xlsx,Rivers,2,9,2,13,49,3,52,140
+Q3 2023,Road Transport Data Q1_2026.xlsx,Sokoto,5,9,1,15,36,11,47,58
+Q3 2023,Road Transport Data Q1_2026.xlsx,Taraba,0,24,0,24,79,0,79,162
+Q3 2023,Road Transport Data Q1_2026.xlsx,Yobe,8,19,1,28,93,12,105,132
+Q3 2023,Road Transport Data Q1_2026.xlsx,Zamfara,1,9,0,10,38,1,39,49
+Q4 2023,Road Transport Data Q1_2026.xlsx,Abia,9,15,2,26,159,14,173,298
+Q4 2023,Road Transport Data Q1_2026.xlsx,Adamawa,9,33,0,42,153,11,164,327
+Q4 2023,Road Transport Data Q1_2026.xlsx,Akwa Ibom,5,4,3,12,24,15,39,66
+Q4 2023,Road Transport Data Q1_2026.xlsx,Anambra,8,13,11,32,71,9,80,288
+Q4 2023,Road Transport Data Q1_2026.xlsx,Bauchi,23,59,1,83,361,46,407,657
+Q4 2023,Road Transport Data Q1_2026.xlsx,Bayelsa,0,2,1,3,14,0,14,17
+Q4 2023,Road Transport Data Q1_2026.xlsx,Benue,13,25,4,42,114,23,137,227
+Q4 2023,Road Transport Data Q1_2026.xlsx,Borno,4,15,0,19,210,5,215,313
+Q4 2023,Road Transport Data Q1_2026.xlsx,Cross River,9,14,3,26,42,16,58,130
+Q4 2023,Road Transport Data Q1_2026.xlsx,Delta,11,26,1,38,123,29,152,303
+Q4 2023,Road Transport Data Q1_2026.xlsx,Ebonyi,8,15,2,25,72,11,83,129
+Q4 2023,Road Transport Data Q1_2026.xlsx,Edo,12,29,5,46,102,16,118,247
+Q4 2023,Road Transport Data Q1_2026.xlsx,Ekiti,2,18,4,24,37,2,39,80
+Q4 2023,Road Transport Data Q1_2026.xlsx,Enugu,9,29,4,42,193,16,209,332
+Q4 2023,Road Transport Data Q1_2026.xlsx,FCT,47,199,50,296,548,69,617,1635
+Q4 2023,Road Transport Data Q1_2026.xlsx,Gombe,18,96,4,118,464,29,493,827
+Q4 2023,Road Transport Data Q1_2026.xlsx,Imo,12,13,4,29,72,24,96,197
+Q4 2023,Road Transport Data Q1_2026.xlsx,Jigawa,18,93,3,114,460,36,496,769
+Q4 2023,Road Transport Data Q1_2026.xlsx,Kaduna,71,131,7,209,889,150,1039,1838
+Q4 2023,Road Transport Data Q1_2026.xlsx,Kano,23,35,1,59,265,62,327,461
+Q4 2023,Road Transport Data Q1_2026.xlsx,Katsina,13,27,0,40,207,45,252,356
+Q4 2023,Road Transport Data Q1_2026.xlsx,Kebbi,15,35,0,50,219,40,259,606
+Q4 2023,Road Transport Data Q1_2026.xlsx,Kogi,32,71,4,107,355,65,420,1015
+Q4 2023,Road Transport Data Q1_2026.xlsx,Kwara,24,44,7,75,316,57,373,605
+Q4 2023,Road Transport Data Q1_2026.xlsx,Lagos,13,47,41,101,127,17,144,475
+Q4 2023,Road Transport Data Q1_2026.xlsx,Nasarawa,25,153,34,212,555,32,587,993
+Q4 2023,Road Transport Data Q1_2026.xlsx,Niger,39,59,1,99,649,97,746,1048
+Q4 2023,Road Transport Data Q1_2026.xlsx,Ogun,66,114,22,202,521,102,623,1343
+Q4 2023,Road Transport Data Q1_2026.xlsx,Ondo,35,60,5,100,264,54,318,704
+Q4 2023,Road Transport Data Q1_2026.xlsx,Osun,26,54,16,96,287,47,334,712
+Q4 2023,Road Transport Data Q1_2026.xlsx,Oyo,38,82,7,127,372,78,450,828
+Q4 2023,Road Transport Data Q1_2026.xlsx,Plateau,13,57,4,74,244,28,272,461
+Q4 2023,Road Transport Data Q1_2026.xlsx,Rivers,3,9,4,16,28,3,31,113
+Q4 2023,Road Transport Data Q1_2026.xlsx,Sokoto,6,19,0,25,110,13,123,175
+Q4 2023,Road Transport Data Q1_2026.xlsx,Taraba,4,39,0,43,113,13,126,214
+Q4 2023,Road Transport Data Q1_2026.xlsx,Yobe,18,30,2,50,340,31,371,494
+Q4 2023,Road Transport Data Q1_2026.xlsx,Zamfara,6,8,1,15,36,18,54,131
+Q1 2024,Road Transport Data Q1_2026.xlsx,Abia,5,12,2,19,45,5,50,94
+Q1 2024,Road Transport Data Q1_2026.xlsx,Adamawa,10,14,5,29,163,27,190,296
+Q1 2024,Road Transport Data Q1_2026.xlsx,Akwa Ibom,3,5,2,10,23,5,28,57
+Q1 2024,Road Transport Data Q1_2026.xlsx,Anambra,11,16,4,31,73,13,86,222
+Q1 2024,Road Transport Data Q1_2026.xlsx,Bauchi,25,72,2,99,442,45,487,812
+Q1 2024,Road Transport Data Q1_2026.xlsx,Bayelsa,4,7,2,13,26,5,31,113
+Q1 2024,Road Transport Data Q1_2026.xlsx,Benue,25,53,5,83,317,49,366,692
+Q1 2024,Road Transport Data Q1_2026.xlsx,Borno,2,22,2,26,173,3,176,219
+Q1 2024,Road Transport Data Q1_2026.xlsx,Cross River,9,20,3,32,112,15,127,180
+Q1 2024,Road Transport Data Q1_2026.xlsx,Delta,10,17,4,31,76,18,94,173
+Q1 2024,Road Transport Data Q1_2026.xlsx,Ebonyi,8,18,17,43,60,19,79,148
+Q1 2024,Road Transport Data Q1_2026.xlsx,Edo,21,28,12,61,159,39,198,401
+Q1 2024,Road Transport Data Q1_2026.xlsx,Ekiti,7,16,1,24,55,9,64,114
+Q1 2024,Road Transport Data Q1_2026.xlsx,Enugu,12,28,4,44,164,24,188,363
+Q1 2024,Road Transport Data Q1_2026.xlsx,FCT,43,178,52,273,504,62,566,1531
+Q1 2024,Road Transport Data Q1_2026.xlsx,Gombe,20,64,4,88,349,44,393,865
+Q1 2024,Road Transport Data Q1_2026.xlsx,Imo,18,13,3,34,134,36,170,279
+Q1 2024,Road Transport Data Q1_2026.xlsx,Jigawa,17,75,3,95,308,41,349,526
+Q1 2024,Road Transport Data Q1_2026.xlsx,Kaduna,68,107,5,180,828,171,999,1706
+Q1 2024,Road Transport Data Q1_2026.xlsx,Kano,14,39,1,54,236,30,266,495
+Q1 2024,Road Transport Data Q1_2026.xlsx,Katsina,16,19,0,35,133,38,171,242
+Q1 2024,Road Transport Data Q1_2026.xlsx,Kebbi,11,22,0,33,250,41,291,449
+Q1 2024,Road Transport Data Q1_2026.xlsx,Kogi,38,70,13,121,500,83,583,1141
+Q1 2024,Road Transport Data Q1_2026.xlsx,Kwara,28,38,8,74,300,70,370,709
+Q1 2024,Road Transport Data Q1_2026.xlsx,Lagos,15,62,36,113,165,18,183,540
+Q1 2024,Road Transport Data Q1_2026.xlsx,Nasarawa,24,138,7,169,438,41,479,885
+Q1 2024,Road Transport Data Q1_2026.xlsx,Niger,38,85,4,127,433,119,552,1115
+Q1 2024,Road Transport Data Q1_2026.xlsx,Ogun,53,131,16,200,542,98,640,1266
+Q1 2024,Road Transport Data Q1_2026.xlsx,Ondo,20,58,6,84,245,35,280,537
+Q1 2024,Road Transport Data Q1_2026.xlsx,Osun,29,61,10,100,376,96,472,863
+Q1 2024,Road Transport Data Q1_2026.xlsx,Oyo,40,77,14,131,298,68,366,967
+Q1 2024,Road Transport Data Q1_2026.xlsx,Plateau,11,63,3,77,185,15,200,426
+Q1 2024,Road Transport Data Q1_2026.xlsx,Rivers,4,10,1,15,32,4,36,60
+Q1 2024,Road Transport Data Q1_2026.xlsx,Sokoto,14,10,0,24,122,41,163,236
+Q1 2024,Road Transport Data Q1_2026.xlsx,Taraba,7,31,0,38,98,17,115,231
+Q1 2024,Road Transport Data Q1_2026.xlsx,Yobe,8,28,3,39,234,13,247,378
+Q1 2024,Road Transport Data Q1_2026.xlsx,Zamfara,5,8,0,13,61,14,75,130
+Q2 2024,Road Transport Data Q1_2026.xlsx,Abia,6,12,2,20,86,15,101,177
+Q2 2024,Road Transport Data Q1_2026.xlsx,Adamawa,3,37,4,44,145,7,152,253
+Q2 2024,Road Transport Data Q1_2026.xlsx,Akwa Ibom,6,5,2,13,35,12,47,84
+Q2 2024,Road Transport Data Q1_2026.xlsx,Anambra,9,11,3,23,68,11,79,184
+Q2 2024,Road Transport Data Q1_2026.xlsx,Bauchi,24,31,0,55,305,54,359,578
+Q2 2024,Road Transport Data Q1_2026.xlsx,Bayelsa,1,6,2,9,16,6,22,47
+Q2 2024,Road Transport Data Q1_2026.xlsx,Benue,14,50,5,69,267,37,304,501
+Q2 2024,Road Transport Data Q1_2026.xlsx,Borno,3,8,1,12,26,3,29,44
+Q2 2024,Road Transport Data Q1_2026.xlsx,Cross River,7,10,3,20,36,8,44,92
+Q2 2024,Road Transport Data Q1_2026.xlsx,Delta,11,24,2,37,144,17,161,264
+Q2 2024,Road Transport Data Q1_2026.xlsx,Ebonyi,9,9,0,18,45,12,57,105
+Q2 2024,Road Transport Data Q1_2026.xlsx,Edo,13,29,8,50,117,16,133,317
+Q2 2024,Road Transport Data Q1_2026.xlsx,Ekiti,3,16,2,21,60,3,63,120
+Q2 2024,Road Transport Data Q1_2026.xlsx,Enugu,11,30,5,46,175,35,210,445
+Q2 2024,Road Transport Data Q1_2026.xlsx,FCT,47,191,54,292,695,71,766,1837
+Q2 2024,Road Transport Data Q1_2026.xlsx,Gombe,19,47,5,71,243,33,276,489
+Q2 2024,Road Transport Data Q1_2026.xlsx,Imo,6,6,0,12,74,21,95,127
+Q2 2024,Road Transport Data Q1_2026.xlsx,Jigawa,17,43,0,60,185,26,211,366
+Q2 2024,Road Transport Data Q1_2026.xlsx,Kaduna,49,106,2,157,765,124,889,1559
+Q2 2024,Road Transport Data Q1_2026.xlsx,Kano,24,23,1,48,233,74,307,426
+Q2 2024,Road Transport Data Q1_2026.xlsx,Katsina,10,16,0,26,107,18,125,226
+Q2 2024,Road Transport Data Q1_2026.xlsx,Kebbi,11,16,0,27,65,16,81,161
+Q2 2024,Road Transport Data Q1_2026.xlsx,Kogi,36,60,9,105,330,89,419,853
+Q2 2024,Road Transport Data Q1_2026.xlsx,Kwara,15,34,3,52,210,44,254,405
+Q2 2024,Road Transport Data Q1_2026.xlsx,Lagos,22,77,48,147,186,31,217,657
+Q2 2024,Road Transport Data Q1_2026.xlsx,Nasarawa,35,125,4,164,485,55,540,870
+Q2 2024,Road Transport Data Q1_2026.xlsx,Niger,38,81,2,121,441,94,535,826
+Q2 2024,Road Transport Data Q1_2026.xlsx,Ogun,57,102,20,179,519,92,611,1371
+Q2 2024,Road Transport Data Q1_2026.xlsx,Ondo,35,52,7,94,226,50,276,591
+Q2 2024,Road Transport Data Q1_2026.xlsx,Osun,26,55,6,87,291,37,328,700
+Q2 2024,Road Transport Data Q1_2026.xlsx,Oyo,41,83,9,133,421,103,524,1056
+Q2 2024,Road Transport Data Q1_2026.xlsx,Plateau,11,47,6,64,189,13,202,430
+Q2 2024,Road Transport Data Q1_2026.xlsx,Rivers,6,5,2,13,31,14,45,86
+Q2 2024,Road Transport Data Q1_2026.xlsx,Sokoto,9,15,1,25,107,19,126,211
+Q2 2024,Road Transport Data Q1_2026.xlsx,Taraba,4,28,0,32,83,8,91,159
+Q2 2024,Road Transport Data Q1_2026.xlsx,Yobe,16,22,0,38,155,21,176,289
+Q2 2024,Road Transport Data Q1_2026.xlsx,Zamfara,7,13,0,20,84,16,100,187
+Q3 2024,Road Transport Data Q1_2026.xlsx,Abia,5,10,0,15,104,17,121,196
+Q3 2024,Road Transport Data Q1_2026.xlsx,Adamawa,6,35,2,43,107,10,117,203
+Q3 2024,Road Transport Data Q1_2026.xlsx,Akwa Ibom,3,2,2,7,13,4,17,51
+Q3 2024,Road Transport Data Q1_2026.xlsx,Anambra,9,11,1,21,49,15,64,140
+Q3 2024,Road Transport Data Q1_2026.xlsx,Bauchi,11,35,0,46,260,17,277,411
+Q3 2024,Road Transport Data Q1_2026.xlsx,Bayelsa,1,4,0,5,18,1,19,27
+Q3 2024,Road Transport Data Q1_2026.xlsx,Benue,13,30,2,45,121,25,146,231
+Q3 2024,Road Transport Data Q1_2026.xlsx,Borno,3,9,1,13,42,5,47,85
+Q3 2024,Road Transport Data Q1_2026.xlsx,Cross River,5,10,2,17,34,6,40,87
+Q3 2024,Road Transport Data Q1_2026.xlsx,Delta,7,14,4,25,65,10,75,114
+Q3 2024,Road Transport Data Q1_2026.xlsx,Ebonyi,9,9,4,22,29,11,40,94
+Q3 2024,Road Transport Data Q1_2026.xlsx,Edo,9,23,3,35,99,12,111,245
+Q3 2024,Road Transport Data Q1_2026.xlsx,Ekiti,5,15,1,21,53,7,60,125
+Q3 2024,Road Transport Data Q1_2026.xlsx,Enugu,8,17,3,28,66,14,80,272
+Q3 2024,Road Transport Data Q1_2026.xlsx,FCT,37,95,27,159,323,56,379,881
+Q3 2024,Road Transport Data Q1_2026.xlsx,Gombe,8,49,3,60,226,13,239,395
+Q3 2024,Road Transport Data Q1_2026.xlsx,Imo,4,9,1,14,39,1,40,93
+Q3 2024,Road Transport Data Q1_2026.xlsx,Jigawa,28,89,0,117,539,73,612,961
+Q3 2024,Road Transport Data Q1_2026.xlsx,Kaduna,36,82,6,124,504,106,610,1200
+Q3 2024,Road Transport Data Q1_2026.xlsx,Kano,14,20,1,35,177,59,236,322
+Q3 2024,Road Transport Data Q1_2026.xlsx,Katsina,8,9,0,17,90,26,116,123
+Q3 2024,Road Transport Data Q1_2026.xlsx,Kebbi,9,20,1,30,99,32,131,274
+Q3 2024,Road Transport Data Q1_2026.xlsx,Kogi,21,44,11,76,253,27,280,685
+Q3 2024,Road Transport Data Q1_2026.xlsx,Kwara,14,37,2,53,198,32,230,395
+Q3 2024,Road Transport Data Q1_2026.xlsx,Lagos,21,54,32,107,161,24,185,513
+Q3 2024,Road Transport Data Q1_2026.xlsx,Nasarawa,10,88,3,101,303,17,320,549
+Q3 2024,Road Transport Data Q1_2026.xlsx,Niger,33,50,1,84,369,113,482,788
+Q3 2024,Road Transport Data Q1_2026.xlsx,Ogun,47,114,29,190,477,91,568,1506
+Q3 2024,Road Transport Data Q1_2026.xlsx,Ondo,19,38,7,64,122,41,163,324
+Q3 2024,Road Transport Data Q1_2026.xlsx,Osun,22,41,4,67,263,44,307,626
+Q3 2024,Road Transport Data Q1_2026.xlsx,Oyo,36,86,7,129,368,67,435,792
+Q3 2024,Road Transport Data Q1_2026.xlsx,Plateau,8,43,1,52,154,14,168,281
+Q3 2024,Road Transport Data Q1_2026.xlsx,Rivers,5,5,3,13,24,5,29,64
+Q3 2024,Road Transport Data Q1_2026.xlsx,Sokoto,7,12,0,19,52,16,68,149
+Q3 2024,Road Transport Data Q1_2026.xlsx,Taraba,4,24,1,29,66,5,71,143
+Q3 2024,Road Transport Data Q1_2026.xlsx,Yobe,6,32,1,39,167,7,174,302
+Q3 2024,Road Transport Data Q1_2026.xlsx,Zamfara,4,7,0,11,30,12,42,57
+Q4 2024,Road Transport Data Q1_2026.xlsx,Abia,5,15,0,20,99,22,121,208
+Q4 2024,Road Transport Data Q1_2026.xlsx,Adamawa,4,45,4,53,150,8,158,465
+Q4 2024,Road Transport Data Q1_2026.xlsx,Akwa Ibom,7,8,2,17,34,15,49,95
+Q4 2024,Road Transport Data Q1_2026.xlsx,Anambra,7,17,1,25,103,12,115,274
+Q4 2024,Road Transport Data Q1_2026.xlsx,Bauchi,18,62,3,83,395,36,431,670
+Q4 2024,Road Transport Data Q1_2026.xlsx,Bayelsa,0,5,0,5,13,0,13,26
+Q4 2024,Road Transport Data Q1_2026.xlsx,Benue,13,31,5,49,143,22,165,333
+Q4 2024,Road Transport Data Q1_2026.xlsx,Borno,9,28,3,40,150,47,197,227
+Q4 2024,Road Transport Data Q1_2026.xlsx,Cross River,10,18,2,30,81,19,100,145
+Q4 2024,Road Transport Data Q1_2026.xlsx,Delta,7,27,6,40,126,8,134,359
+Q4 2024,Road Transport Data Q1_2026.xlsx,Ebonyi,8,21,2,31,90,15,105,258
+Q4 2024,Road Transport Data Q1_2026.xlsx,Edo,21,21,7,49,129,28,157,357
+Q4 2024,Road Transport Data Q1_2026.xlsx,Ekiti,4,14,2,20,118,6,124,205
+Q4 2024,Road Transport Data Q1_2026.xlsx,Enugu,16,40,9,65,190,36,226,582
+Q4 2024,Road Transport Data Q1_2026.xlsx,FCT,31,121,29,181,397,55,452,973
+Q4 2024,Road Transport Data Q1_2026.xlsx,Gombe,19,72,1,92,284,31,315,725
+Q4 2024,Road Transport Data Q1_2026.xlsx,Imo,6,14,1,21,55,12,67,148
+Q4 2024,Road Transport Data Q1_2026.xlsx,Jigawa,38,73,2,113,559,269,828,1319
+Q4 2024,Road Transport Data Q1_2026.xlsx,Kaduna,68,116,7,191,909,174,1083,1871
+Q4 2024,Road Transport Data Q1_2026.xlsx,Kano,14,36,2,52,162,26,188,312
+Q4 2024,Road Transport Data Q1_2026.xlsx,Katsina,10,17,1,28,148,42,190,264
+Q4 2024,Road Transport Data Q1_2026.xlsx,Kebbi,13,27,0,40,210,26,236,322
+Q4 2024,Road Transport Data Q1_2026.xlsx,Kogi,28,44,6,78,336,51,387,765
+Q4 2024,Road Transport Data Q1_2026.xlsx,Kwara,17,33,4,54,233,56,289,507
+Q4 2024,Road Transport Data Q1_2026.xlsx,Lagos,29,86,41,156,260,46,306,780
+Q4 2024,Road Transport Data Q1_2026.xlsx,Nasarawa,27,83,17,127,436,37,473,928
+Q4 2024,Road Transport Data Q1_2026.xlsx,Niger,52,69,6,127,760,152,912,1570
+Q4 2024,Road Transport Data Q1_2026.xlsx,Ogun,62,124,57,243,566,87,653,1849
+Q4 2024,Road Transport Data Q1_2026.xlsx,Ondo,21,55,11,87,185,44,229,506
+Q4 2024,Road Transport Data Q1_2026.xlsx,Osun,15,45,11,71,250,22,272,612
+Q4 2024,Road Transport Data Q1_2026.xlsx,Oyo,53,92,16,161,401,90,491,1097
+Q4 2024,Road Transport Data Q1_2026.xlsx,Plateau,21,66,7,94,300,49,349,610
+Q4 2024,Road Transport Data Q1_2026.xlsx,Rivers,2,4,0,6,26,3,29,35
+Q4 2024,Road Transport Data Q1_2026.xlsx,Sokoto,5,5,0,10,57,7,64,104
+Q4 2024,Road Transport Data Q1_2026.xlsx,Taraba,4,15,1,20,67,10,77,109
+Q4 2024,Road Transport Data Q1_2026.xlsx,Yobe,14,38,3,55,259,30,289,431
+Q4 2024,Road Transport Data Q1_2026.xlsx,Zamfara,5,20,0,25,100,17,117,231
+Q1 2025,Road Transport Data Q1_2026.xlsx,Abia,6,13,0,19,107,9,116,206
+Q1 2025,Road Transport Data Q1_2026.xlsx,Adamawa,4,43,2,49,146,6,152,288
+Q1 2025,Road Transport Data Q1_2026.xlsx,Akwa Ibom,4,5,1,10,10,7,17,27
+Q1 2025,Road Transport Data Q1_2026.xlsx,Anambra,9,9,1,19,72,24,96,146
+Q1 2025,Road Transport Data Q1_2026.xlsx,Bauchi,22,46,0,68,314,41,355,465
+Q1 2025,Road Transport Data Q1_2026.xlsx,Bayelsa,1,9,0,10,28,1,29,51
+Q1 2025,Road Transport Data Q1_2026.xlsx,Benue,14,46,9,69,207,27,234,454
+Q1 2025,Road Transport Data Q1_2026.xlsx,Borno,13,25,1,39,183,36,219,264
+Q1 2025,Road Transport Data Q1_2026.xlsx,Cross River,14,16,6,36,69,20,89,142
+Q1 2025,Road Transport Data Q1_2026.xlsx,Delta,7,26,3,36,111,29,140,289
+Q1 2025,Road Transport Data Q1_2026.xlsx,Ebonyi,4,13,4,21,34,5,39,125
+Q1 2025,Road Transport Data Q1_2026.xlsx,Edo,12,31,10,53,159,47,206,396
+Q1 2025,Road Transport Data Q1_2026.xlsx,Ekiti,4,9,4,17,47,4,51,87
+Q1 2025,Road Transport Data Q1_2026.xlsx,Enugu,22,37,13,72,209,49,258,587
+Q1 2025,Road Transport Data Q1_2026.xlsx,FCT,22,106,19,147,308,35,343,797
+Q1 2025,Road Transport Data Q1_2026.xlsx,Gombe,15,61,21,97,421,32,453,763
+Q1 2025,Road Transport Data Q1_2026.xlsx,Imo,8,18,3,29,124,21,145,264
+Q1 2025,Road Transport Data Q1_2026.xlsx,Jigawa,22,64,2,88,359,39,398,921
+Q1 2025,Road Transport Data Q1_2026.xlsx,Kaduna,70,141,5,216,925,127,1052,2113
+Q1 2025,Road Transport Data Q1_2026.xlsx,Kano,29,39,2,70,371,82,453,600
+Q1 2025,Road Transport Data Q1_2026.xlsx,Katsina,14,23,0,37,339,56,395,558
+Q1 2025,Road Transport Data Q1_2026.xlsx,Kebbi,18,20,0,38,161,39,200,284
+Q1 2025,Road Transport Data Q1_2026.xlsx,Kogi,52,51,9,112,566,104,670,1354
+Q1 2025,Road Transport Data Q1_2026.xlsx,Kwara,25,39,3,67,294,83,377,582
+Q1 2025,Road Transport Data Q1_2026.xlsx,Lagos,30,85,38,153,254,36,290,768
+Q1 2025,Road Transport Data Q1_2026.xlsx,Nasarawa,31,125,1,157,462,64,526,878
+Q1 2025,Road Transport Data Q1_2026.xlsx,Niger,42,86,6,134,786,164,950,1589
+Q1 2025,Road Transport Data Q1_2026.xlsx,Ogun,57,128,43,228,486,95,581,1555
+Q1 2025,Road Transport Data Q1_2026.xlsx,Ondo,18,79,3,100,240,52,292,603
+Q1 2025,Road Transport Data Q1_2026.xlsx,Osun,20,51,2,73,194,32,226,682
+Q1 2025,Road Transport Data Q1_2026.xlsx,Oyo,46,91,14,151,412,78,490,1026
+Q1 2025,Road Transport Data Q1_2026.xlsx,Plateau,7,100,10,117,307,11,318,596
+Q1 2025,Road Transport Data Q1_2026.xlsx,Rivers,3,2,2,7,3,4,7,19
+Q1 2025,Road Transport Data Q1_2026.xlsx,Sokoto,11,7,0,18,76,20,96,121
+Q1 2025,Road Transport Data Q1_2026.xlsx,Taraba,3,11,0,14,59,14,73,90
+Q1 2025,Road Transport Data Q1_2026.xlsx,Yobe,16,32,1,49,269,49,318,456
+Q1 2025,Road Transport Data Q1_2026.xlsx,Zamfara,11,17,2,30,186,51,237,359
+Q2 2025,Road Transport Data Q1_2026.xlsx,Abia,4,9,0,13,89,7,96,127
+Q2 2025,Road Transport Data Q1_2026.xlsx,Adamawa,7,46,2,55,162,8,170,373
+Q2 2025,Road Transport Data Q1_2026.xlsx,Akwa Ibom,6,5,1,12,29,13,42,69
+Q2 2025,Road Transport Data Q1_2026.xlsx,Anambra,8,16,4,28,82,16,98,247
+Q2 2025,Road Transport Data Q1_2026.xlsx,Bauchi,23,60,5,88,402,58,460,686
+Q2 2025,Road Transport Data Q1_2026.xlsx,Bayelsa,2,8,3,13,15,2,17,49
+Q2 2025,Road Transport Data Q1_2026.xlsx,Benue,4,36,6,46,135,9,144,269
+Q2 2025,Road Transport Data Q1_2026.xlsx,Borno,13,37,3,53,230,33,263,359
+Q2 2025,Road Transport Data Q1_2026.xlsx,Cross River,5,19,7,31,46,6,52,122
+Q2 2025,Road Transport Data Q1_2026.xlsx,Delta,11,18,3,32,92,22,114,319
+Q2 2025,Road Transport Data Q1_2026.xlsx,Ebonyi,14,24,2,40,99,38,137,408
+Q2 2025,Road Transport Data Q1_2026.xlsx,Edo,16,31,6,53,164,28,192,561
+Q2 2025,Road Transport Data Q1_2026.xlsx,Ekiti,3,23,2,28,39,3,42,76
+Q2 2025,Road Transport Data Q1_2026.xlsx,Enugu,23,40,1,64,162,46,208,509
+Q2 2025,Road Transport Data Q1_2026.xlsx,FCT,28,134,43,205,422,39,461,1225
+Q2 2025,Road Transport Data Q1_2026.xlsx,Gombe,16,45,3,64,206,37,243,348
+Q2 2025,Road Transport Data Q1_2026.xlsx,Imo,6,23,2,31,101,16,117,254
+Q2 2025,Road Transport Data Q1_2026.xlsx,Jigawa,17,75,10,102,424,24,448,674
+Q2 2025,Road Transport Data Q1_2026.xlsx,Kaduna,65,128,5,198,948,140,1088,2078
+Q2 2025,Road Transport Data Q1_2026.xlsx,Kano,29,66,0,95,382,83,465,622
+Q2 2025,Road Transport Data Q1_2026.xlsx,Katsina,8,10,0,18,104,22,126,169
+Q2 2025,Road Transport Data Q1_2026.xlsx,Kebbi,11,22,0,33,179,18,197,351
+Q2 2025,Road Transport Data Q1_2026.xlsx,Kogi,27,47,10,84,334,78,412,893
+Q2 2025,Road Transport Data Q1_2026.xlsx,Kwara,18,53,2,73,311,28,339,604
+Q2 2025,Road Transport Data Q1_2026.xlsx,Lagos,28,69,47,144,234,35,269,736
+Q2 2025,Road Transport Data Q1_2026.xlsx,Nasarawa,11,79,3,93,243,15,258,479
+Q2 2025,Road Transport Data Q1_2026.xlsx,Niger,34,62,4,100,380,69,449,868
+Q2 2025,Road Transport Data Q1_2026.xlsx,Ogun,64,162,60,286,703,119,822,1987
+Q2 2025,Road Transport Data Q1_2026.xlsx,Ondo,29,68,9,106,256,37,293,680
+Q2 2025,Road Transport Data Q1_2026.xlsx,Osun,12,40,1,53,212,24,236,495
+Q2 2025,Road Transport Data Q1_2026.xlsx,Oyo,44,100,11,155,468,69,537,1133
+Q2 2025,Road Transport Data Q1_2026.xlsx,Plateau,14,77,7,98,239,25,264,506
+Q2 2025,Road Transport Data Q1_2026.xlsx,Rivers,4,10,5,19,16,9,25,103
+Q2 2025,Road Transport Data Q1_2026.xlsx,Sokoto,9,21,0,30,145,15,160,222
+Q2 2025,Road Transport Data Q1_2026.xlsx,Taraba,3,24,0,27,86,4,90,120
+Q2 2025,Road Transport Data Q1_2026.xlsx,Yobe,14,32,0,46,285,33,318,401
+Q2 2025,Road Transport Data Q1_2026.xlsx,Zamfara,6,9,0,15,96,17,113,166
+Q3 2025,Road Transport Data Q1_2026.xlsx,Abia,9,11,0,20,82,17,99,146
+Q3 2025,Road Transport Data Q1_2026.xlsx,Adamawa,0,31,3,34,92,0,92,161
+Q3 2025,Road Transport Data Q1_2026.xlsx,Akwa Ibom,13,8,3,24,24,17,41,86
+Q3 2025,Road Transport Data Q1_2026.xlsx,Anambra,9,21,4,34,91,13,104,274
+Q3 2025,Road Transport Data Q1_2026.xlsx,Bauchi,14,34,1,49,223,25,248,372
+Q3 2025,Road Transport Data Q1_2026.xlsx,Bayelsa,2,8,1,11,18,3,21,47
+Q3 2025,Road Transport Data Q1_2026.xlsx,Benue,13,55,10,78,209,17,226,413
+Q3 2025,Road Transport Data Q1_2026.xlsx,Borno,8,37,4,49,174,22,196,406
+Q3 2025,Road Transport Data Q1_2026.xlsx,Cross River,2,11,5,18,48,3,51,107
+Q3 2025,Road Transport Data Q1_2026.xlsx,Delta,8,37,3,48,139,13,152,323
+Q3 2025,Road Transport Data Q1_2026.xlsx,Ebonyi,9,8,2,19,29,13,42,78
+Q3 2025,Road Transport Data Q1_2026.xlsx,Edo,22,27,8,57,148,53,201,468
+Q3 2025,Road Transport Data Q1_2026.xlsx,Ekiti,0,16,0,16,48,0,48,68
+Q3 2025,Road Transport Data Q1_2026.xlsx,Enugu,18,25,3,46,142,42,184,357
+Q3 2025,Road Transport Data Q1_2026.xlsx,FCT,49,157,43,249,497,56,553,1307
+Q3 2025,Road Transport Data Q1_2026.xlsx,Gombe,15,44,1,60,261,16,277,416
+Q3 2025,Road Transport Data Q1_2026.xlsx,Imo,5,3,1,9,18,16,34,49
+Q3 2025,Road Transport Data Q1_2026.xlsx,Jigawa,16,60,2,78,283,34,317,489
+Q3 2025,Road Transport Data Q1_2026.xlsx,Kaduna,49,84,8,141,608,105,713,1252
+Q3 2025,Road Transport Data Q1_2026.xlsx,Kano,27,56,2,85,253,62,315,511
+Q3 2025,Road Transport Data Q1_2026.xlsx,Katsina,11,18,0,29,95,25,120,267
+Q3 2025,Road Transport Data Q1_2026.xlsx,Kebbi,3,21,1,25,62,4,66,104
+Q3 2025,Road Transport Data Q1_2026.xlsx,Kogi,26,31,8,65,200,34,234,519
+Q3 2025,Road Transport Data Q1_2026.xlsx,Kwara,15,57,8,80,248,22,270,532
+Q3 2025,Road Transport Data Q1_2026.xlsx,Lagos,21,79,38,138,211,42,253,775
+Q3 2025,Road Transport Data Q1_2026.xlsx,Nasarawa,25,66,9,100,281,47,328,601
+Q3 2025,Road Transport Data Q1_2026.xlsx,Niger,22,52,4,78,284,82,366,563
+Q3 2025,Road Transport Data Q1_2026.xlsx,Ogun,68,134,59,261,535,101,636,1973
+Q3 2025,Road Transport Data Q1_2026.xlsx,Ondo,20,62,2,84,267,42,309,588
+Q3 2025,Road Transport Data Q1_2026.xlsx,Osun,12,60,8,80,289,16,305,723
+Q3 2025,Road Transport Data Q1_2026.xlsx,Oyo,41,90,18,149,386,49,435,950
+Q3 2025,Road Transport Data Q1_2026.xlsx,Plateau,11,58,10,79,154,18,172,410
+Q3 2025,Road Transport Data Q1_2026.xlsx,Rivers,4,19,4,27,39,8,47,110
+Q3 2025,Road Transport Data Q1_2026.xlsx,Sokoto,4,18,0,22,160,14,174,244
+Q3 2025,Road Transport Data Q1_2026.xlsx,Taraba,4,29,2,35,66,6,72,140
+Q3 2025,Road Transport Data Q1_2026.xlsx,Yobe,11,27,3,41,147,17,164,324
+Q3 2025,Road Transport Data Q1_2026.xlsx,Zamfara,3,12,1,16,45,23,68,115
+Q4 2025,Road Transport Data Q1_2026.xlsx,Abia,9,17,2,28,140,22,162,252
+Q4 2025,Road Transport Data Q1_2026.xlsx,Adamawa,6,32,2,40,109,9,118,338
+Q4 2025,Road Transport Data Q1_2026.xlsx,Akwa Ibom,2,11,1,14,21,2,23,41
+Q4 2025,Road Transport Data Q1_2026.xlsx,Anambra,9,21,7,37,82,20,102,348
+Q4 2025,Road Transport Data Q1_2026.xlsx,Bauchi,37,69,0,106,612,60,672,895
+Q4 2025,Road Transport Data Q1_2026.xlsx,Bayelsa,1,12,3,16,25,4,29,72
+Q4 2025,Road Transport Data Q1_2026.xlsx,Benue,11,29,9,49,97,16,113,299
+Q4 2025,Road Transport Data Q1_2026.xlsx,Borno,8,33,7,48,161,13,174,300
+Q4 2025,Road Transport Data Q1_2026.xlsx,Cross River,6,17,2,25,77,11,88,134
+Q4 2025,Road Transport Data Q1_2026.xlsx,Delta,12,27,1,40,112,14,126,315
+Q4 2025,Road Transport Data Q1_2026.xlsx,Ebonyi,9,20,1,30,75,18,93,220
+Q4 2025,Road Transport Data Q1_2026.xlsx,Edo,14,23,8,45,117,18,135,336
+Q4 2025,Road Transport Data Q1_2026.xlsx,Ekiti,5,12,0,17,42,5,47,93
+Q4 2025,Road Transport Data Q1_2026.xlsx,Enugu,14,53,5,72,266,21,287,642
+Q4 2025,Road Transport Data Q1_2026.xlsx,FCT,27,135,35,197,408,62,470,990
+Q4 2025,Road Transport Data Q1_2026.xlsx,Gombe,30,54,2,86,387,56,443,631
+Q4 2025,Road Transport Data Q1_2026.xlsx,Imo,8,15,1,24,55,13,68,162
+Q4 2025,Road Transport Data Q1_2026.xlsx,Jigawa,29,84,4,117,427,78,505,830
+Q4 2025,Road Transport Data Q1_2026.xlsx,Kaduna,53,116,6,175,689,144,833,1607
+Q4 2025,Road Transport Data Q1_2026.xlsx,Kano,34,81,4,119,510,72,582,989
+Q4 2025,Road Transport Data Q1_2026.xlsx,Katsina,6,24,1,31,224,10,234,316
+Q4 2025,Road Transport Data Q1_2026.xlsx,Kebbi,6,19,0,25,117,8,125,224
+Q4 2025,Road Transport Data Q1_2026.xlsx,Kogi,30,48,10,88,481,84,565,1107
+Q4 2025,Road Transport Data Q1_2026.xlsx,Kwara,23,55,7,85,244,47,291,642
+Q4 2025,Road Transport Data Q1_2026.xlsx,Lagos,27,77,37,141,194,40,234,848
+Q4 2025,Road Transport Data Q1_2026.xlsx,Nasarawa,31,64,3,98,259,64,323,519
+Q4 2025,Road Transport Data Q1_2026.xlsx,Niger,31,87,5,123,486,91,577,963
+Q4 2025,Road Transport Data Q1_2026.xlsx,Ogun,51,133,53,237,466,83,549,1555
+Q4 2025,Road Transport Data Q1_2026.xlsx,Ondo,19,67,6,92,300,45,345,654
+Q4 2025,Road Transport Data Q1_2026.xlsx,Osun,22,75,5,102,310,35,345,776
+Q4 2025,Road Transport Data Q1_2026.xlsx,Oyo,44,95,35,174,388,71,459,1141
+Q4 2025,Road Transport Data Q1_2026.xlsx,Plateau,21,73,10,104,266,44,310,766
+Q4 2025,Road Transport Data Q1_2026.xlsx,Rivers,2,7,3,12,17,2,19,62
+Q4 2025,Road Transport Data Q1_2026.xlsx,Sokoto,6,15,0,21,55,19,74,114
+Q4 2025,Road Transport Data Q1_2026.xlsx,Taraba,5,30,1,36,79,13,92,164
+Q4 2025,Road Transport Data Q1_2026.xlsx,Yobe,23,33,1,57,307,37,344,554
+Q4 2025,Road Transport Data Q1_2026.xlsx,Zamfara,6,12,2,20,121,23,144,218
+Q1 2026,Road Transport Data Q1_2026.xlsx,Abia,15,13,1,29,95,24,119,229
+Q1 2026,Road Transport Data Q1_2026.xlsx,Adamawa,10,45,1,56,241,22,263,392
+Q1 2026,Road Transport Data Q1_2026.xlsx,Akwa Ibom,6,8,3,17,22,16,38,56
+Q1 2026,Road Transport Data Q1_2026.xlsx,Anambra,13,14,6,33,112,26,138,242
+Q1 2026,Road Transport Data Q1_2026.xlsx,Bauchi,28,71,5,104,532,64,596,884
+Q1 2026,Road Transport Data Q1_2026.xlsx,Bayelsa,6,5,4,15,25,12,37,82
+Q1 2026,Road Transport Data Q1_2026.xlsx,Benue,18,47,7,72,217,34,251,460
+Q1 2026,Road Transport Data Q1_2026.xlsx,Borno,6,17,5,28,96,13,109,169
+Q1 2026,Road Transport Data Q1_2026.xlsx,Cross River,8,6,3,17,57,20,77,113
+Q1 2026,Road Transport Data Q1_2026.xlsx,Delta,8,18,1,27,82,17,99,217
+Q1 2026,Road Transport Data Q1_2026.xlsx,Ebonyi,8,17,6,31,55,15,70,170
+Q1 2026,Road Transport Data Q1_2026.xlsx,Edo,21,14,2,37,84,37,121,256
+Q1 2026,Road Transport Data Q1_2026.xlsx,Ekiti,5,14,2,21,53,6,59,96
+Q1 2026,Road Transport Data Q1_2026.xlsx,Enugu,12,34,2,48,144,48,192,419
+Q1 2026,Road Transport Data Q1_2026.xlsx,FCT,38,123,22,183,306,43,349,949
+Q1 2026,Road Transport Data Q1_2026.xlsx,Gombe,22,52,1,75,363,50,413,607
+Q1 2026,Road Transport Data Q1_2026.xlsx,Imo,12,13,1,26,60,15,75,152
+Q1 2026,Road Transport Data Q1_2026.xlsx,Jigawa,21,56,4,81,323,38,361,640
+Q1 2026,Road Transport Data Q1_2026.xlsx,Kaduna,99,207,10,316,1154,198,1352,2849
+Q1 2026,Road Transport Data Q1_2026.xlsx,Kano,26,84,6,116,417,51,468,753
+Q1 2026,Road Transport Data Q1_2026.xlsx,Katsina,11,26,1,38,196,34,230,342
+Q1 2026,Road Transport Data Q1_2026.xlsx,Kebbi,8,25,0,33,100,22,122,190
+Q1 2026,Road Transport Data Q1_2026.xlsx,Kogi,33,57,3,93,420,72,492,970
+Q1 2026,Road Transport Data Q1_2026.xlsx,Kwara,21,45,9,75,305,38,343,680
+Q1 2026,Road Transport Data Q1_2026.xlsx,Lagos,26,65,40,131,231,39,270,626
+Q1 2026,Road Transport Data Q1_2026.xlsx,Nasarawa,19,78,12,109,245,30,275,533
+Q1 2026,Road Transport Data Q1_2026.xlsx,Niger,29,83,3,115,480,52,532,1063
+Q1 2026,Road Transport Data Q1_2026.xlsx,Ogun,48,137,29,214,496,87,583,1397
+Q1 2026,Road Transport Data Q1_2026.xlsx,Ondo,21,50,7,78,228,30,258,678
+Q1 2026,Road Transport Data Q1_2026.xlsx,Osun,22,51,10,83,237,32,269,766
+Q1 2026,Road Transport Data Q1_2026.xlsx,Oyo,35,118,19,172,455,48,503,1234
+Q1 2026,Road Transport Data Q1_2026.xlsx,Plateau,13,82,10,105,275,27,302,774
+Q1 2026,Road Transport Data Q1_2026.xlsx,Rivers,3,13,8,24,25,5,30,63
+Q1 2026,Road Transport Data Q1_2026.xlsx,Sokoto,10,5,0,15,44,10,54,88
+Q1 2026,Road Transport Data Q1_2026.xlsx,Taraba,13,30,2,45,124,30,154,252
+Q1 2026,Road Transport Data Q1_2026.xlsx,Yobe,14,21,0,35,193,37,230,318
+Q1 2026,Road Transport Data Q1_2026.xlsx,Zamfara,6,17,0,23,83,5,88,207

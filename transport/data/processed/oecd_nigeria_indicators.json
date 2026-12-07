@@ -1,0 +1,46 @@
+{
+  "indicators": {
+    "2015": {
+      "fatalities_latest_year": 2014,
+      "fatalities_latest_year_count": 5996,
+      "fatalities_prior_year_count": 6450,
+      "bac_limit_general_g_l": 0.5,
+      "speeding_pct_fatal_crashes": 32.0,
+      "drink_driving_pct_fatal_crashes": 1.0,
+      "drugs_pct_fatal_crashes": 1.0,
+      "phone_pct_fatal_crashes": 0.4,
+      "fatigue_pct_fatal_crashes": 2.0,
+      "seatbelt_front_pct": 80.0,
+      "helmet_wearing_pct": 60.0,
+      "lead_agency": "Federal Road Safety Corps (FRSC)"
+    },
+    "2016": {
+      "fatalities_latest_year": 2015,
+      "fatalities_latest_year_count": 5440,
+      "fatalities_prior_year_count": 5996,
+      "bac_limit_general_g_l": 0.5,
+      "speeding_pct_fatal_crashes": 29.0,
+      "drink_driving_pct_fatal_crashes": 1.0,
+      "drugs_pct_fatal_crashes": 1.0,
+      "phone_pct_fatal_crashes": null,
+      "fatigue_pct_fatal_crashes": 2.0,
+      "seatbelt_front_pct": 80.0,
+      "helmet_wearing_pct": 60.0,
+      "lead_agency": "Federal Road Safety Corps (FRSC)"
+    },
+    "2017": {
+      "fatalities_latest_year": 2016,
+      "fatalities_latest_year_count": 5053,
+      "fatalities_prior_year_count": 5440,
+      "bac_limit_general_g_l": 0.5,
+      "speeding_pct_fatal_crashes": 29.0,
+      "drink_driving_pct_fatal_crashes": 1.0,
+      "drugs_pct_fatal_crashes": 0.5,
+      "phone_pct_fatal_crashes": 0.3,
+      "fatigue_pct_fatal_crashes": 1.3,
+      "seatbelt_front_pct": 80.0,
+      "helmet_wearing_pct": 60.0,
+      "lead_agency": "Federal Road Safety Corps (FRSC)"
+    }
+  }
+}

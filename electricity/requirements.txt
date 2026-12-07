@@ -1,0 +1,15 @@
+numpy
+pandas
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+xgboost
+shap
+pymc==5.28.4     # version used for the paper results
+arviz==0.23.4    # newer ArviZ renames the HDI columns in az.summary
+geopandas
+plotly
+statsmodels   # exploratory notebook only
+jupyter
+nbconvert

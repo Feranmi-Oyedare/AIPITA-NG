@@ -1,0 +1,23 @@
+# Core
+numpy
+pandas
+scipy
+matplotlib
+
+# Excel / PDF extraction
+openpyxl
+pdfplumber
+
+# Modelling
+scikit-learn
+xgboost
+shap
+
+# Bayesian structural time series (Notebook 05)
+pymc
+arviz
+
+# Notebook environment
+nbconvert
+jupyter
+nbformat

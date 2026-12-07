@@ -1,0 +1,9 @@
+Road features from heigit_NG_planet_roadsurface_lines.gpkg + nigeria_states_gaul.geojson
+  HeiGIT: 26,164 segments, 61,907 km
+  assigned 61,748 km to states (159 km outside the state polygons, e.g. coast/border)
+  World Bank roads (~2009): 773 federal links in 36 states (treat as indicative)
+  GRIP4: 88,086 km in 37 states
+  wrote road_features_state.csv (37 states, 19 features)
+Emergency access: 51,022 facilities, 5,773 hospitals (secondary/tertiary)
+  + MAP travel time to care
+  wrote emergency_features_state.csv (37 states)

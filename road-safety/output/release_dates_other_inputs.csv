@@ -1,0 +1,11 @@
+input,publication delay,extra_lag_quarters,treatment in backtest
+"Calendar (holidays, festive season, elections, subsidy removal)",known in advance,0,used for the target quarter itself
+"Rainfall, CHIRPS final (UCSB)",about 3 weeks after month end,1,at a start-of-quarter forecast the last full quarter is not yet final: quarter t-2 used
+"Temperature, ERA5-Land monthly (ECMWF via GEE)",about 2-3 months,1,quarter t-2 used
+"Night lights, VIIRS monthly (NOAA via GEE)",about 1-2 months,1,quarter t-2 used
+"Petrol price, NBS PMS Price Watch",about 1-2 months after the month,1,quarter t-2 used
+"Conflict, ACLED","about 1 week, but records are revised later",0,"quarter t-1 used; values come from a Sept 2026 download, so later revisions are included (cannot be undone)"
+"Population, NBS projections + WorldPop R2025A growth",WorldPop R2025A released 2025,0,not used by Tier 1-3 forecasts; only for per-person rates
+"Roads, HeiGIT Planet road surface (2020 and 2024 imagery)",dataset released 2025,0,"NOT available for any test-quarter forecast: excluded from real-time models, exploratory use only"
+"Hospitals, GRID3 NGA Health Facilities v2.0",released Dec 2024,0,not used in forecasts; data-quality analysis only
+"Travel time to care, Malaria Atlas Project 2019",released 2020,0,not used in forecasts; data-quality analysis only
