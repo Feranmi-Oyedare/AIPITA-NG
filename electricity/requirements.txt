@@ -3,13 +3,13 @@ pandas
 openpyxl
 matplotlib
 seaborn
-scikit-learn
-xgboost
-shap
-pymc==5.28.4     # version used for the paper results
-arviz==0.23.4    # newer ArviZ renames the HDI columns in az.summary
+scikit-learn==1.8.0   # versions used for the paper results
+xgboost==3.2.0
+shap==0.51.0
+pymc==5.28.4
+arviz==0.23.4         # newer ArviZ renames the HDI columns in az.summary
 geopandas
 plotly
-statsmodels   # exploratory notebook only
+statsmodels           # exploratory notebook only
 jupyter
 nbconvert
