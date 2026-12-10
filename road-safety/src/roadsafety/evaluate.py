@@ -27,6 +27,7 @@ def run(cfg: dict | None = None) -> pd.DataFrame:
                          threshold=wc["surge_threshold"], min_past=wc["min_past_errors"])
 
     F.to_csv(art / "backtest_forecasts.csv", index=False)
+    E.to_csv(art / "backtest_test_set.csv", index=False)
     pm.to_csv(art / "metrics.csv", index=False)
     wm.to_csv(art / "warning_metrics.csv", index=False)
     manifest = json.loads((proc / "manifest.json").read_text())

@@ -19,3 +19,4 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["slow: runs the full pipeline on the real panel (about 30 s)"]

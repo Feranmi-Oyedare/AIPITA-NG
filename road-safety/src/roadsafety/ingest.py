@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from roadsafety.config import load_config
+from roadsafety.config import load_config, ROOT
 from roadsafety.release_dates import nbs_release_table
 
 PANEL_COLUMNS = ["state", "period", "year", "quarter", "killed", "has_crash_data", "pop_nbs_anchored"]
@@ -39,7 +39,7 @@ def run(cfg: dict | None = None) -> dict:
 
     manifest = {
         "ingested_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "source_file": str(src.relative_to(cfg["paths"]["processed"].parents[1])),
+        "source_file": str(src.relative_to(ROOT)),
         "source_sha256": file_hash(src),
         "rows": len(panel),
         "states": panel["state"].nunique(),
