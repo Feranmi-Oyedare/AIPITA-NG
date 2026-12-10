@@ -12,3 +12,8 @@ venv/
 .DS_Store
 __MACOSX/
 ~$*
+
+# build and run outputs
+*.egg-info/
+data/processed/
+artifacts/
