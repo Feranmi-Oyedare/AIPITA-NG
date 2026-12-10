@@ -1,0 +1,4 @@
+paths:
+  panel: research/output/master_panel.csv   # built by the research pipeline
+  processed: data/processed                  # cleaned inputs written by ingest
+  artifacts: artifacts                       # models and metrics (later steps)
