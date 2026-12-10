@@ -2,3 +2,14 @@ paths:
   panel: research/output/master_panel.csv   # built by the research pipeline
   processed: data/processed                  # cleaned inputs written by ingest
   artifacts: artifacts                       # models and metrics (later steps)
+
+backtest:
+  first_target: 2018Q4
+  eval_start: 2023Q1      # test window used in the paper
+  eval_end: 2026Q1
+  scenarios: [ideal, start, end]
+
+warnings:
+  surge_threshold: 0.2    # surge = more than 20% above the usual level
+  cutoffs: [0.5, 0.65]    # 0.5 pre-specified; 0.65 used in the Outlook
+  min_past_errors: 74     # need this many past errors before estimating a probability

@@ -7,9 +7,14 @@ from abc import ABC, abstractmethod
 import numpy as np
 import pandas as pd
 
+import warnings
+
+import statsmodels.api as sm
+
 
 class Model(ABC):
     name = "base"
+    min_quarters = 1
 
     def fit(self, history: pd.DataFrame) -> "Model":
         """history: one row per (state, period) with columns state, period, qtr, killed."""
@@ -27,6 +32,49 @@ class Model(ABC):
         if h is None:
             return pd.Series(dtype=float)
         return h.loc[h["qtr"] == int(target[-1]), "killed"]
+
+
+class Tier2(Model):
+    """Paper Tier 2: negative binomial regression with a state effect, a quarter-of-year effect and a
+    COVID-2020Q2 flag; recent quarters weigh more (half-life 2 years)."""
+    name = "Tier 2"
+    min_quarters = 3
+
+    def __init__(self, half_life_years: float = 2.0):
+        self.half_life_years = half_life_years
+
+    def _design(self, states, qtrs, periods) -> np.ndarray:
+        s = pd.get_dummies(pd.Categorical(list(states), categories=self.states), prefix="s", drop_first=True, dtype=float)
+        q = pd.get_dummies(pd.Categorical(list(qtrs), categories=[1, 2, 3, 4]), prefix="q", drop_first=True, dtype=float)
+        X = pd.concat([s, q], axis=1)
+        X["covid"] = (pd.Series(list(periods)) == "2020Q2").astype(float).values
+        return sm.add_constant(X, has_constant="add").to_numpy()
+
+    def fit(self, history):
+        super().fit(history)
+        self.states = sorted(history["state"].unique())
+        y = history["killed"].to_numpy(dtype=float)
+        X = self._design(history["state"], history["qtr"], history["period"])
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            try:   # step 1: estimate over-dispersion (alpha)
+                a = sm.NegativeBinomial(y, X).fit(disp=0, maxiter=300, method="bfgs").params[-1]
+                a = float(np.clip(a, 0.01, 2)) if np.isfinite(a) else 0.2
+            except Exception:
+                a = 0.2
+            age = pd.PeriodIndex(history["period"], freq="Q").asi8
+            w = 0.5 ** ((age.max() - age) / 4 / self.half_life_years)
+            # step 2: weighted negative binomial regression with that alpha
+            self.params = sm.GLM(y, X, family=sm.families.NegativeBinomial(alpha=a), var_weights=w).fit().params
+        self.alpha = a
+        return self
+
+    def predict(self, states, target):
+        states = list(states)
+        X = self._design(states, [int(target[-1])] * len(states), [target] * len(states))
+        mu = pd.Series(np.exp(X @ self.params), index=states, name=self.name)
+        mu[[s not in self.states for s in states]] = np.nan     # never guess for an unseen state
+        return mu
 
 
 class SeasonalNaive(Model):

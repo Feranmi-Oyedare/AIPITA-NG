@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from roadsafety.models import Persistence, SeasonalAverage, SeasonalNaive, Tier1, seasonal_index
+from roadsafety.models import Persistence, SeasonalAverage, SeasonalNaive, Tier1, seasonal_index, Tier2
 
 
 def test_seasonal_index_averages_to_one(toy_history):
@@ -34,3 +34,9 @@ def test_persistence_uses_latest_value(toy_history):
 def test_seasonal_average_uses_last_three(toy_history):
     fc = SeasonalAverage().fit(toy_history).predict(["A"], "2025Q1")
     assert fc["A"] == 10            # only two Q1 values (10, 10) exist, and tail(3) uses both
+
+
+def test_tier2_recovers_a_perfectly_seasonal_series(toy_history):
+    fc = Tier2().fit(toy_history).predict(["A", "B"], "2025Q3")
+    assert fc["A"] == pytest.approx(30, rel=0.01)
+    assert fc["B"] == pytest.approx(60, rel=0.01)
