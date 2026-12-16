@@ -1,0 +1,13 @@
+{
+  "evaluated_at": "2026-12-16T12:28:57+00:00",
+  "data_sha256": "286a8a513cd2",
+  "test_state_quarters": 481,
+  "mae_start": {
+    "Seasonal naive": 16.058,
+    "Seasonal average (3 yrs)": 13.452,
+    "Persistence": 15.742,
+    "Tier 1": 12.648,
+    "Tier 1 (last 8 quarters)": 13.35,
+    "Tier 2": 12.925
+  }
+}
