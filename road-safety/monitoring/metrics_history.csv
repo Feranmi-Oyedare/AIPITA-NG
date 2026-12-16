@@ -1,0 +1,2 @@
+evaluated_at,data_sha256,latest_data_quarter,test_state_quarters,mae Seasonal naive,mae Seasonal average (3 yrs),mae Persistence,mae Tier 1,mae Tier 1 (last 8 quarters),mae Tier 2,warnings at 65%,correct warnings at 65%
+2026-12-16T12:18:40+00:00,286a8a513cd2,2026Q1,481,16.058,13.452,15.742,12.648,13.35,12.925,65,34

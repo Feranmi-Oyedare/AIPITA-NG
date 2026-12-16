@@ -13,10 +13,11 @@ PAPER_MAE = {"Tier 2": 12.92, "Tier 1": 12.65, "Tier 1 (last 8 quarters)": 13.35
 
 @pytest.fixture(scope="module")
 def run(tmp_path_factory):
-    """Run every stage once, into a temporary folder so real artifacts are untouched."""
+    """Run every stage once, into a temporary folder so real artifacts and history are untouched."""
     cfg = load_config()
     tmp = tmp_path_factory.mktemp("pipeline")
     cfg["paths"]["processed"], cfg["paths"]["artifacts"] = tmp / "processed", tmp / "artifacts"
+    cfg["paths"]["history"] = tmp / "history.csv"
     ingest.run(cfg)
     assert validate.run(cfg).ok
     pm = evaluate.run(cfg)
@@ -45,3 +46,11 @@ def test_outlook_reproduces_paper(run):
     warned = outlook[outlook.status == "WARNING"].groupby("target_quarter").size()
     assert warned["2026Q4"] == 7 and warned["2027Q1"] == 4
     assert national.set_index("target_quarter").loc["2026Q4", "forecast"] == pytest.approx(1529, abs=1)
+
+
+def test_history_logs_only_new_data(run):
+    path = run[0]["paths"]["history"]
+    assert len(pd.read_csv(path)) == 1                                   # first run wrote one row
+    assert evaluate.log_history(path, {"data_sha256": pd.read_csv(path)["data_sha256"].iloc[-1]}) is False
+    assert evaluate.log_history(path, {"data_sha256": "new-data"}) is True
+    assert len(pd.read_csv(path)) == 2
