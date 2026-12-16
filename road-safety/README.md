@@ -1,4 +1,86 @@
-# Forecasting reported road deaths for Nigeria's 37 states in real time
+# Nigeria Road Safety Outlook
+
+**Live dashboard:** https://nigeria-road-safety-outlook.streamlit.app · **API:** https://roadsafety-api.onrender.com/docs
+
+Quarterly forecasts of **reported** road-crash deaths for Nigeria's 37 states, with surge warnings.
+The pipeline validates the data, replays history to measure accuracy, retrains, and republishes the
+Outlook automatically every week. The forecasting method comes from the accompanying research paper
+(below); this part of the repository turns it into a tested, deployed system.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A["NBS / FRSC road transport releases<br/>(PDF and Excel, irregular)"] -->|research pipeline<br/>manual step on each release| B["master_panel.csv"]
+    subgraph GHA["GitHub Actions - every Monday"]
+        C["ingest<br/>manifest + data hash"] --> D{"validate"}
+        D -- "errors" --> X["job fails<br/>email alert"]
+        D -- "ok" --> E["evaluate<br/>leakage-safe backtest"]
+        E --> F["train<br/>model.pkl + metadata"]
+        F --> G["forecast<br/>Outlook"]
+    end
+    B --> C
+    E --> H[("monitoring/<br/>metrics_history.csv")]
+    G --> I[("published/<br/>Outlook files")]
+    I --> J["Streamlit dashboard"]
+    B --> K["Docker image on Render<br/>runs the pipeline at build"]
+    K --> L["FastAPI<br/>/outlook /warnings /metrics"]
+```
+
+## How it works
+
+| Stage | Module | What it does |
+|---|---|---|
+| ingest | `roadsafety.ingest` | Loads the state x quarter panel and NBS release dates; writes a manifest with a SHA-256 data fingerprint |
+| validate | `roadsafety.validate` | Checks states, duplicates, death counts and release dates; errors stop the pipeline, warnings are logged |
+| evaluate | `roadsafety.backtest`, `roadsafety.metrics` | Replays 2018-2026: each forecast uses only data published by its issue date; scores MAE, WAPE, bias and surge warnings |
+| train | `roadsafety.train` | Fits the production model on everything public today and saves it with metadata |
+| forecast | `roadsafety.forecast` | Current and next quarter for every state, 80% ranges, surge warnings |
+| serve | `roadsafety.api`, `dashboard/app.py` | FastAPI service (Docker, Render) and Streamlit dashboard |
+
+## Run it yourself
+
+```bash
+cd road-safety
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev,api,dashboard]"
+
+roadsafety run                         # ingest -> validate -> evaluate -> train -> forecast
+pytest                                 # 29 tests, including the paper regression tests
+uvicorn roadsafety.api:app --reload    # API at http://127.0.0.1:8000/docs
+streamlit run dashboard/app.py         # dashboard at http://localhost:8501
+
+docker build -t roadsafety-api . && docker run -p 8000:8000 roadsafety-api
+```
+
+## Engineering decisions
+
+- **No look-ahead.** NBS publishes 2-14 months late. `roadsafety.availability` restricts every forecast,
+  in the backtest and in production, to quarters released by its issue date; a test checks every
+  historical forecast for leakage.
+- **The refactor is proven, not assumed.** Regression tests require the package to reproduce the paper
+  exactly (Tier 2 MAE 12.92 on 481 test state-quarters; 65 warnings, 34 correct; the 22 Oct 2026 Outlook).
+- **Batch prediction.** Forecasts are computed on a schedule and served from files, so the API never
+  refits a model during a request.
+- **Independent front ends.** The dashboard reads the published files, not the API, so it keeps working
+  when the free-tier API is asleep.
+- **Bad data fails loudly.** Validation errors stop the scheduled job, which emails the repository owner.
+- **Traceable results.** Every metrics row and saved model records the hash of the data it came from;
+  the metrics history gains a row only when the data changes.
+
+## Limitations
+
+- Forecasts are of **reported** deaths. The WHO estimated about 36,700 road deaths in Nigeria in 2021, against 6,205 reported.
+- New NBS releases are published as PDFs at irregular times with no API, so adding a new quarter (its
+  release date and the rebuilt panel) is a manual step; everything after it is automated.
+- Tier 1 (all quarters) was identified on the test quarters and is reported as exploratory.
+- The free Render instance sleeps when idle; the first request after a pause takes about a minute.
+
+The research code is unchanged in `research/`; run the commands in the section below from that folder.
+
+---
+
+## Research paper: Forecasting reported road deaths for Nigeria's 37 states in real time
 
 Code and processed data for *Forecasting Reported Road Deaths for Nigeria's 37 States in Real Time: Simple
 Models, Early Warnings and the Limits of the Data* (Feranmi Oyedare, Hamoye Foundation).

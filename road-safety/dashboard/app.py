@@ -9,7 +9,7 @@ import pandas as pd
 import streamlit as st
 
 PUBLISHED = Path(__file__).resolve().parents[1] / "published"
-API_URL = ""   # paste your Render URL here after deploying the API, e.g. https://roadsafety-api.onrender.com
+API_URL = "https://roadsafety-api.onrender.com"   # paste your Render URL here after deploying the API, e.g. https://roadsafety-api.onrender.com
 REPO_URL = "https://github.com/Feranmi-Oyedare/AIPITA-NG/tree/main/road-safety"
 STATUS_COLOURS = {"WARNING": "#c0392b", "No warning": "#2e86c1", "Insufficient data": "#aab7b8"}
 
