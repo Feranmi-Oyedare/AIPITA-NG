@@ -1,7 +1,8 @@
 paths:
   panel: research/output/master_panel.csv   # built by the research pipeline
   processed: data/processed                  # cleaned inputs written by ingest
-  artifacts: artifacts                       # models and metrics (later steps)
+  artifacts: artifacts                       # models and metrics (not committed)
+  history: monitoring/metrics_history.csv    # one row per data version (committed)
 
 backtest:
   first_target: 2018Q4
