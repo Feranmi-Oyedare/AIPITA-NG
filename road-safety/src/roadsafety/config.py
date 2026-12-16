@@ -1,10 +1,12 @@
 """Load settings from config/default.yaml and turn relative paths into absolute ones."""
+import os
 from pathlib import Path
 
 import yaml
 
-# src/roadsafety/config.py -> parents[2] is the road-safety folder
-ROOT = Path(__file__).resolve().parents[2]
+# Project folder. Servers set ROADSAFETY_HOME (the Docker image uses /app);
+# locally it is worked out from this file's location.
+ROOT = Path(os.environ.get("ROADSAFETY_HOME", Path(__file__).resolve().parents[2]))
 
 
 def load_config(path: str | Path | None = None) -> dict:

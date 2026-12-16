@@ -110,3 +110,10 @@ def warnings():
 def metrics():
     """Backtest accuracy behind the forecasts, and the data it was computed on."""
     return load()["metrics"]
+
+
+@app.get("/", include_in_schema=False)
+def root():
+    """Send visitors of the bare address to the interactive docs."""
+    from fastapi.responses import RedirectResponse
+    return RedirectResponse("/docs")
